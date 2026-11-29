@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-28",
- "capAsOf": "2026-11-28",
+ "asOf": "2026-11-29",
+ "capAsOf": "2026-11-29",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -501,7 +501,7 @@
   },
   "designwithinreach": {
    "rk": {
-    "pct": 2,
+    "pct": 15,
     "listed": true
    },
    "cap": {
@@ -585,7 +585,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 0.1,
+    "pct": 3,
     "listed": true
    }
   },
@@ -859,22 +859,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 7.5,
+    "pct": 8.5,
     "listed": true,
     "upTo": true,
-    "min": 1.5,
+    "min": 4,
     "depts": [
      {
-      "n": "Men's Suiting (suits, blazers, wool overcoats)",
-      "p": 7.5
-     },
-     {
-      "n": "Macy's Marketplace and Furniture, Mattresses",
-      "p": 1.5
-     },
-     {
       "n": "Everything Else",
-      "p": 3
+      "p": 8.5
+     },
+     {
+      "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
+      "p": 4
      }
     ]
    },
@@ -895,7 +891,7 @@
     ]
    },
    "bf": {
-    "pct": 10,
+    "pct": 11,
     "listed": true
    }
   },
@@ -913,7 +909,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 5,
     "listed": true
    }
   },
@@ -931,7 +927,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 3,
+    "pct": 7,
     "listed": true
    }
   },
@@ -973,7 +969,7 @@
   },
   "bloomingdales": {
    "rk": {
-    "pct": 15,
+    "pct": 12,
     "listed": true
    },
    "cap": {
@@ -985,7 +981,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 12,
+    "pct": 13,
     "listed": true
    }
   },
@@ -1081,7 +1077,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 8,
     "listed": true
    }
   },
@@ -1505,7 +1501,7 @@
   },
   "katespade": {
    "rk": {
-    "pct": 15,
+    "pct": 20,
     "listed": true
    },
    "cap": {
@@ -1577,7 +1573,7 @@
   },
   "nike": {
    "rk": {
-    "pct": 2,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -1611,22 +1607,22 @@
     ]
    },
    "cap": {
-    "pct": 3.5,
+    "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 0.75,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 3.5
+      "p": 2
      },
      {
       "n": "EVO SL",
-      "p": 1
+      "p": 0.75
      },
      {
       "n": "Sambas, Gazelles and Spezials",
-      "p": 1
+      "p": 0.75
      }
     ]
    },
@@ -1675,7 +1671,7 @@
   },
   "underarmour": {
    "rk": {
-    "pct": 12,
+    "pct": 15,
     "listed": true
    },
    "cap": {
@@ -1687,7 +1683,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 11,
+    "pct": 13,
     "listed": true
    }
   },
@@ -1697,7 +1693,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 3.5,
     "listed": true,
     "upTo": true
    },
@@ -1992,14 +1988,14 @@
     "listed": true
    },
    "cap": {
-    "pct": 2.5,
+    "pct": 1,
     "listed": true,
     "upTo": true,
-    "min": 2.5,
+    "min": 1,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 2.5
+      "p": 1
      }
     ]
    },
@@ -2123,20 +2119,12 @@
       "p": 6
      },
      {
-      "n": "Meta Virtual Reality Products",
-      "p": 6
-     },
-     {
       "n": "Ring Home Security & Monitoring",
       "p": 6
      },
      {
       "n": "Select Sony Video and Projectors",
       "p": 6
-     },
-     {
-      "n": "Blink Home Security and Video",
-      "p": 5
      },
      {
       "n": "Corsair Computer Accessories & Peripherals",
@@ -2208,6 +2196,10 @@
      },
      {
       "n": "Lenovo Mini PCs",
+      "p": 4
+     },
+     {
+      "n": "Meta Virtual Reality Products",
       "p": 4
      },
      {
@@ -2303,6 +2295,10 @@
       "p": 2
      },
      {
+      "n": "Blink Home Security and Video",
+      "p": 2
+     },
+     {
       "n": "CyberPowerPC Products",
       "p": 2
      },
@@ -2332,6 +2328,10 @@
      },
      {
       "n": "IBUYPOWER brand",
+      "p": 2
+     },
+     {
+      "n": "Insta360 Products",
       "p": 2
      },
      {
@@ -2396,6 +2396,14 @@
      },
      {
       "n": "Sonicare Small and Major Appliances",
+      "p": 2
+     },
+     {
+      "n": "Sonos Home Audio & Speakers",
+      "p": 2
+     },
+     {
+      "n": "Sony Headphones",
       "p": 2
      },
      {
@@ -2693,102 +2701,118 @@
     ]
    },
    "bf": {
-    "pct": 14,
+    "pct": 16,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 1.33,
     "depts": [
      {
-      "n": "Shark | Ninja Health, Wellness & Personal Care, Or Small Appliances",
-      "p": 14
+      "n": "Acer, ASUS, HP, Lenovo, Samsung Chromebooks",
+      "p": 16
      },
      {
-      "n": "Acer, Lenovo, ASUS, HP, Samsung Chromebooks",
-      "p": 12
+      "n": "Logitech PC Gaming Accessories",
+      "p": 16
      },
      {
-      "n": "HP Printers (Excluding Laser)",
-      "p": 10
+      "n": "Shark | Ninja Health, Wellness & Personal Care, & Small Appliances",
+      "p": 16
      },
      {
-      "n": "Ring Home Security & Monitoring",
-      "p": 10
-     },
-     {
-      "n": "Sony Headphones",
-      "p": 10
-     },
-     {
-      "n": "Dyson Small Appliances, Health, Wellness & Personal Care",
-      "p": 8
-     },
-     {
-      "n": "Roku Flat-Screen TVs",
-      "p": 8
-     },
-     {
-      "n": "LG Home Audio & Speakers",
-      "p": 7
-     },
-     {
-      "n": "Acer Mini PCs",
-      "p": 6
+      "n": "Googlebooks",
+      "p": 16
      },
      {
       "n": "DJI Cameras, Camcorders & Drones",
-      "p": 6
+      "p": 13.33
      },
      {
-      "n": "Lenovo Tablets",
-      "p": 6
+      "n": "Dyson Health, Wellness & Personal Care, & Small Appliances",
+      "p": 13.33
+     },
+     {
+      "n": "LG Home Audio & Speakers",
+      "p": 13.33
      },
      {
       "n": "LG Major Appliances",
-      "p": 6
+      "p": 13.33
      },
      {
       "n": "Logitech Computer Accessories & Peripherals",
-      "p": 6
+      "p": 13.33
+     },
+     {
+      "n": "Ring Home Security & Monitoring",
+      "p": 13.33
+     },
+     {
+      "n": "Sony Headphones",
+      "p": 13.33
+     },
+     {
+      "n": "Alienware Gaming Laptops",
+      "p": 10.66
+     },
+     {
+      "n": "Dell Gaming Laptops",
+      "p": 10.66
+     },
+     {
+      "n": "Logitech Video Games",
+      "p": 10.66
+     },
+     {
+      "n": "Meta Virtual Reality",
+      "p": 10.66
+     },
+     {
+      "n": "Roku Flat-Screen TVs",
+      "p": 10.66
+     },
+     {
+      "n": "Sonos Home Audio & Speakers",
+      "p": 10.66
+     },
+     {
+      "n": "TCL Flat-Screen TVs",
+      "p": 10.66
+     },
+     {
+      "n": "Acer Mini PCs",
+      "p": 8
+     },
+     {
+      "n": "HP Laptops",
+      "p": 8
+     },
+     {
+      "n": "Lenovo Tablets",
+      "p": 8
      },
      {
       "n": "Skullcandy Headphones",
-      "p": 6
+      "p": 8
      },
      {
-      "n": "Sony Digital Cameras & Digital Camera Accessories",
-      "p": 6
-     },
-     {
-      "n": "SteelSeries, Razer, Logitech, Turtle Beach, Or LG PC Gaming Accessories",
-      "p": 6
-     },
-     {
-      "n": "SteelSeries, Razer, Logitech, Turtle Beach, LG, Or Corsair Gaming Monitors",
-      "p": 6
-     },
-     {
-      "n": "SteelSeries, Razer, Logitech, Turtle Beach, LG, Or Corsair Handheld Gaming Accessories",
-      "p": 6
-     },
-     {
-      "n": "SteelSeries, Razer, Logitech, Turtle Beach, LG, Or Corsair Video Game Accessories",
-      "p": 6
+      "n": "Sony Digital Camers & Digital Camera Accessories",
+      "p": 8
      },
      {
       "n": "Select Categories 4%*",
-      "p": 4
+      "p": 5.33
      },
      {
       "n": "Select Categories 2%**",
-      "p": 2
+      "p": 2.66
      },
      {
-      "n": "Select Lenovo Notebooks***",
-      "p": 2
+      "n": "Select Lenovo Notebooks 2% SKUs***",
+      "p": 2.66
      },
      {
       "n": "Other (Exclusions Apply. See Terms)",
-      "p": 1
+      "p": 1.33
      }
     ]
    }
@@ -3227,7 +3251,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7.5,
+    "pct": 8,
     "listed": true
    }
   },
@@ -3333,18 +3357,18 @@
     ]
    },
    "bf": {
-    "pct": 15,
+    "pct": 13.1,
     "listed": true,
     "upTo": true,
-    "min": 6,
+    "min": 5.24,
     "depts": [
      {
       "n": "US Customer Orders",
-      "p": 15
+      "p": 13.1
      },
      {
       "n": "Other (Exclusions Apply)",
-      "p": 6
+      "p": 5.24
      }
     ]
    }
@@ -3393,7 +3417,7 @@
     ]
    },
    "bf": {
-    "pct": 12,
+    "pct": 15.5,
     "listed": true
    }
   },
@@ -3481,7 +3505,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -3733,22 +3757,22 @@
     ]
    },
    "bf": {
-    "pct": 8,
+    "pct": 11,
     "listed": true,
     "upTo": true,
-    "min": 4,
+    "min": 5.5,
     "depts": [
      {
       "n": "Womens/Mens Clothing, Garden Supplies",
-      "p": 8
+      "p": 11
      },
      {
       "n": "Other",
-      "p": 6.66
+      "p": 9.16
      },
      {
       "n": "Home/Garden, Hair/Wigs, Appliances",
-      "p": 4
+      "p": 5.5
      }
     ]
    }
@@ -3791,18 +3815,18 @@
     ]
    },
    "bf": {
-    "pct": 45,
+    "pct": 55,
     "listed": true,
     "upTo": true,
-    "min": 6,
+    "min": 7.33,
     "depts": [
      {
       "n": "New Temu Customer Order",
-      "p": 45
+      "p": 55
      },
      {
       "n": "Existing Temu Customer Order",
-      "p": 6
+      "p": 7.33
      }
     ]
    }
@@ -3928,30 +3952,30 @@
     ]
    },
    "bf": {
-    "pct": 10,
+    "pct": 11,
     "listed": true,
     "upTo": true,
-    "min": 3.33,
+    "min": 3.66,
     "depts": [
      {
       "n": "Cruise",
-      "p": 10
+      "p": 11
      },
      {
       "n": "Activities",
-      "p": 8.33
+      "p": 9.16
      },
      {
       "n": "Hotel Or Vacation Rental",
-      "p": 6.66
+      "p": 7.33
      },
      {
       "n": "Package Booking",
-      "p": 3.33
+      "p": 3.66
      },
      {
       "n": "Car Rental",
-      "p": 3.33
+      "p": 3.66
      }
     ]
    }
