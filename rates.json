@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-02",
- "capAsOf": "2026-12-02",
+ "asOf": "2026-12-03",
+ "capAsOf": "2026-12-03",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -138,15 +138,19 @@
     "pct": 0.5,
     "listed": true,
     "upTo": true,
-    "min": 0.25,
+    "min": 0,
     "depts": [
      {
-      "n": "Everything Else",
+      "n": "All other products",
       "p": 0.5
      },
      {
-      "n": "Pax & Sektion",
-      "p": 0.25
+      "n": "SEKTION products (skus listed in Impact commission terms)",
+      "p": 0
+     },
+     {
+      "n": "PAX products (skus listed in Impact commission terms)",
+      "p": 0
      }
     ]
    },
@@ -231,7 +235,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 0.5,
     "listed": true
    },
    "tcb": {
@@ -775,17 +779,17 @@
     ]
    },
    "cap": {
-    "pct": 0.5,
+    "pct": 2,
     "listed": true,
     "upTo": true,
     "min": 0.5,
     "depts": [
      {
-      "n": "New Membership",
-      "p": 0.5
+      "n": "Everything Else",
+      "p": 2
      },
      {
-      "n": "eComm Orders",
+      "n": "New Membership",
       "p": 0.5
      }
     ]
@@ -835,18 +839,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 8.5,
+    "pct": 5,
     "listed": true,
     "upTo": true,
-    "min": 4,
+    "min": 2.5,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 8.5
+      "p": 5
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 4
+      "p": 2.5
      }
     ]
    },
@@ -957,7 +961,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 11,
+    "pct": 13,
     "listed": true
    }
   },
@@ -967,7 +971,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 3,
     "listed": true
    },
    "tcb": {
@@ -981,26 +985,14 @@
   },
   "neimanmarcus": {
    "rk": {
-    "pct": 20,
-    "listed": true,
-    "upTo": true,
-    "min": 5,
-    "depts": [
-     {
-      "n": "All Other Non-Excluded Items",
-      "p": 20
-     },
-     {
-      "n": "Beauty",
-      "p": 5
-     }
-    ]
+    "pct": 2,
+    "listed": true
    },
    "cap": {
     "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 0.5,
+    "min": 0.75,
     "depts": [
      {
       "n": "Everything Else",
@@ -1008,7 +1000,7 @@
      },
      {
       "n": "Sale and Clearance Flag",
-      "p": 0.5
+      "p": 0.75
      }
     ]
    },
@@ -1281,8 +1273,20 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
-    "listed": true
+    "pct": 1,
+    "listed": true,
+    "upTo": true,
+    "min": 1,
+    "depts": [
+     {
+      "n": "Ship to Store",
+      "p": 1
+     },
+     {
+      "n": "Everything Else",
+      "p": 1
+     }
+    ]
    },
    "tcb": {
     "pct": null,
@@ -1517,7 +1521,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 3.5,
     "listed": true
    },
    "tcb": {
@@ -1647,7 +1651,7 @@
   },
   "underarmour": {
    "rk": {
-    "pct": 15,
+    "pct": 20,
     "listed": true
    },
    "cap": {
@@ -1892,7 +1896,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -2159,10 +2163,6 @@
       "p": 4
      },
      {
-      "n": "De'longhi Appliances",
-      "p": 4
-     },
-     {
       "n": "Epson Projectors & Screens",
       "p": 4
      },
@@ -2200,14 +2200,6 @@
      },
      {
       "n": "Sony Digital Cameras",
-      "p": 4
-     },
-     {
-      "n": "Steel Series PC Gaming & Video Game Accessories",
-      "p": 4
-     },
-     {
-      "n": "TCL TVs",
       "p": 4
      },
      {
@@ -2299,6 +2291,10 @@
       "p": 2
      },
      {
+      "n": "De'longhi Appliances",
+      "p": 2
+     },
+     {
       "n": "Energizer Cell Phone Chargers & Cables",
       "p": 2
      },
@@ -2307,23 +2303,11 @@
       "p": 2
      },
      {
-      "n": "Google Headphones",
-      "p": 2
-     },
-     {
-      "n": "Google Smartwatches",
-      "p": 2
-     },
-     {
       "n": "HyperX PC Gaming Accessories",
       "p": 2
      },
      {
       "n": "IBUYPOWER brand",
-      "p": 2
-     },
-     {
-      "n": "Insta360 Products",
       "p": 2
      },
      {
@@ -2383,6 +2367,14 @@
       "p": 2
      },
      {
+      "n": "Select Google Headphones",
+      "p": 2
+     },
+     {
+      "n": "Select Google Smartwatches",
+      "p": 2
+     },
+     {
       "n": "Select Lenovo Laptops",
       "p": 2
      },
@@ -2399,7 +2391,15 @@
       "p": 2
      },
      {
+      "n": "Steel Series PC Gaming & Video Game Accessories",
+      "p": 2
+     },
+     {
       "n": "TCL Home Computing Products",
+      "p": 2
+     },
+     {
+      "n": "TCL TVs",
       "p": 2
      },
      {
@@ -2420,6 +2420,10 @@
      },
      {
       "n": "HP Inkjet Printers",
+      "p": 1.5
+     },
+     {
+      "n": "Insta360 Products",
       "p": 1.5
      },
      {
@@ -3499,7 +3503,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -3513,7 +3517,7 @@
   },
   "petsmart": {
    "rk": {
-    "pct": 10,
+    "pct": 15,
     "listed": true
    },
    "cap": {
@@ -3619,8 +3623,20 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
-    "listed": true
+    "pct": 1.5,
+    "listed": true,
+    "upTo": true,
+    "min": 1,
+    "depts": [
+     {
+      "n": "NOOK Devices",
+      "p": 1.5
+     },
+     {
+      "n": "Everything Else",
+      "p": 1
+     }
+    ]
    },
    "tcb": {
     "pct": null,
