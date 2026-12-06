@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-05",
- "capAsOf": "2026-12-05",
+ "asOf": "2026-12-06",
+ "capAsOf": "2026-12-06",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -691,8 +691,20 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
-    "listed": true
+    "pct": 2,
+    "listed": true,
+    "upTo": true,
+    "min": 0.5,
+    "depts": [
+     {
+      "n": "Everything Else",
+      "p": 2
+     },
+     {
+      "n": "Membership",
+      "p": 0.5
+     }
+    ]
    },
    "tcb": {
     "pct": 3,
@@ -727,18 +739,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 8,
+    "pct": 6,
     "listed": true,
     "upTo": true,
-    "min": 4,
+    "min": 3,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 8
+      "p": 6
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 4
+      "p": 3
      }
     ]
    },
@@ -837,7 +849,7 @@
   },
   "bloomingdales": {
    "rk": {
-    "pct": 2,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -1381,7 +1393,7 @@
   },
   "katespade": {
    "rk": {
-    "pct": 10,
+    "pct": 15,
     "listed": true
    },
    "cap": {
@@ -1490,7 +1502,7 @@
     "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 0.75,
+    "min": 1,
     "depts": [
      {
       "n": "Everything Else",
@@ -1498,11 +1510,11 @@
      },
      {
       "n": "EVO SL",
-      "p": 0.75
+      "p": 1
      },
      {
       "n": "Sambas, Gazelles and Spezials",
-      "p": 0.75
+      "p": 1
      }
     ]
    },
@@ -1555,7 +1567,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 4,
+    "pct": 25,
     "listed": true
    },
    "tcb": {
@@ -1672,7 +1684,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 11,
+    "pct": 10,
     "listed": true
    }
   },
@@ -1810,7 +1822,7 @@
   },
   "columbia": {
    "rk": {
-    "pct": 22,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -1884,14 +1896,14 @@
     "listed": true
    },
    "bf": {
-    "pct": 2.1,
+    "pct": 7.1,
     "listed": true,
     "upTo": true,
-    "min": 2.1,
+    "min": 7.1,
     "depts": [
      {
       "n": "Other",
-      "p": 2.1
+      "p": 7.1
      }
     ]
    }
@@ -3061,7 +3073,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2.5,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
