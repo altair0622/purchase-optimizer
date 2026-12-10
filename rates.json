@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-09",
- "capAsOf": "2026-12-09",
+ "asOf": "2026-12-10",
+ "capAsOf": "2026-12-10",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -35,18 +35,18 @@
   },
   "cb2": {
    "rk": {
-    "pct": 2,
+    "pct": 4,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 2,
     "depts": [
      {
       "n": "All Other Non-Excluded Items",
-      "p": 2
+      "p": 4
      },
      {
       "n": "Furniture",
-      "p": 1
+      "p": 2
      }
     ]
    },
@@ -129,15 +129,11 @@
     "min": 0,
     "depts": [
      {
-      "n": "All other products",
+      "n": "Everything Else",
       "p": 0.5
      },
      {
-      "n": "SEKTION products (skus listed in Impact commission terms)",
-      "p": 0
-     },
-     {
-      "n": "PAX products (skus listed in Impact commission terms)",
+      "n": "Pax & Sektion",
       "p": 0
      }
     ]
@@ -385,30 +381,30 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 7,
     "listed": true,
     "upTo": true,
-    "min": 3,
+    "min": 3.5,
     "depts": [
      {
       "n": "Decor",
-      "p": 6
+      "p": 7
      },
      {
       "n": "Lawn & Garden",
-      "p": 6
+      "p": 7
      },
      {
       "n": "Tools & Hardware",
-      "p": 6
+      "p": 7
      },
      {
       "n": "Seasonal & Cleaning",
-      "p": 6
+      "p": 7
      },
      {
       "n": "Other",
-      "p": 3
+      "p": 3.5
      }
     ]
    }
@@ -473,7 +469,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 0.5,
     "listed": true
    },
    "tcb": {
@@ -587,18 +583,18 @@
     ]
    },
    "bf": {
-    "pct": 22.5,
+    "pct": 18,
     "listed": true,
     "upTo": true,
     "min": 0,
     "depts": [
      {
       "n": "Flash Deals",
-      "p": 22.5
+      "p": 18
      },
      {
       "n": "Extra Savings Deals",
-      "p": 22.5
+      "p": 18
      },
      {
       "n": "Apparel, Accessories, Shoes, & Jewelry",
@@ -727,18 +723,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 3,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 1.5,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 2
+      "p": 3
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 1
+      "p": 1.5
      }
     ]
    },
@@ -795,7 +791,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 3,
     "listed": true
    }
   },
@@ -841,7 +837,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 0.5,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -849,7 +845,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 12,
+    "pct": 15,
     "listed": true
    }
   },
@@ -933,7 +929,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 12,
+    "pct": 9.1,
     "listed": true
    }
   },
@@ -1169,18 +1165,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 1,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 0.75,
     "depts": [
-     {
-      "n": "Everything Else",
-      "p": 2
-     },
      {
       "n": "Ship to Store",
       "p": 1
+     },
+     {
+      "n": "Everything Else",
+      "p": 0.75
      }
     ]
    },
@@ -1237,20 +1233,8 @@
     "listed": true
    },
    "cap": {
-    "pct": 6,
-    "listed": true,
-    "upTo": true,
-    "min": 1.5,
-    "depts": [
-     {
-      "n": "New Customer",
-      "p": 6
-     },
-     {
-      "n": "Existing Customer",
-      "p": 1.5
-     }
-    ]
+    "pct": 2,
+    "listed": true
    },
    "tcb": {
     "pct": 15,
@@ -1626,7 +1610,7 @@
   },
   "footlocker": {
    "rk": {
-    "pct": 6,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -1668,7 +1652,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 11,
+    "pct": 10,
     "listed": true
    }
   },
@@ -1716,11 +1700,11 @@
   },
   "zappos": {
    "rk": {
-    "pct": 10,
+    "pct": 2,
     "listed": true
    },
    "cap": {
-    "pct": 1.5,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1764,7 +1748,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 7,
     "listed": true
    }
   },
@@ -1860,7 +1844,7 @@
   },
   "dickssportinggoods": {
    "rk": {
-    "pct": 2,
+    "pct": 9,
     "listed": true
    },
    "cap": {
@@ -1880,8 +1864,16 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
-    "listed": true
+    "pct": 7.1,
+    "listed": true,
+    "upTo": true,
+    "min": 7.1,
+    "depts": [
+     {
+      "n": "Other",
+      "p": 7.1
+     }
+    ]
    }
   },
   "rei": {
@@ -1916,7 +1908,7 @@
     "listed": false
    },
    "bf": {
-    "pct": 9,
+    "pct": 8,
     "listed": true
    }
   },
@@ -1955,6 +1947,10 @@
       "p": 7.5
      },
      {
+      "n": "Sony Sound Bars",
+      "p": 7.5
+     },
+     {
       "n": "Amazon Tablets",
       "p": 6
      },
@@ -1979,15 +1975,23 @@
       "p": 6
      },
      {
+      "n": "Select Collectibles & Memorabilia",
+      "p": 6
+     },
+     {
       "n": "Select Sony Video and Projectors",
       "p": 6
      },
      {
-      "n": "Sony Sound Bars",
+      "n": "TCL Home Computing Products",
       "p": 6
      },
      {
-      "n": "TCL Home Computing Products",
+      "n": "WD Home Computing Products",
+      "p": 6
+     },
+     {
+      "n": "Western Digital Home Computing Products",
       "p": 6
      },
      {
@@ -2004,6 +2008,14 @@
      },
      {
       "n": "Dell Laptops",
+      "p": 5
+     },
+     {
+      "n": "Dyson Appliances",
+      "p": 5
+     },
+     {
+      "n": "Dyson Health, Wellness & Personal Care",
       "p": 5
      },
      {
@@ -2063,14 +2075,6 @@
       "p": 4
      },
      {
-      "n": "WD Home Computing Products",
-      "p": 4
-     },
-     {
-      "n": "Western Digital Home Computing Products",
-      "p": 4
-     },
-     {
       "n": "ASUS Chromebooks",
       "p": 3
      },
@@ -2084,14 +2088,6 @@
      },
      {
       "n": "Computer Accessories, Tablet Accessories, and Monitors",
-      "p": 3
-     },
-     {
-      "n": "Dyson Appliances",
-      "p": 3
-     },
-     {
-      "n": "Dyson Health, Wellness & Personal Care",
       "p": 3
      },
      {
@@ -2119,14 +2115,6 @@
       "p": 3
      },
      {
-      "n": "Ninja Appliances",
-      "p": 3
-     },
-     {
-      "n": "Ninja Health, Wellness, & Fitness",
-      "p": 3
-     },
-     {
       "n": "Rocketfish Accessories",
       "p": 3
      },
@@ -2139,11 +2127,7 @@
       "p": 3
      },
      {
-      "n": "Shark Appliances",
-      "p": 3
-     },
-     {
-      "n": "Shark Health, Wellness, & Fitness",
+      "n": "Select Intel Laptops",
       "p": 3
      },
      {
@@ -2247,6 +2231,14 @@
       "p": 2
      },
      {
+      "n": "Ninja Appliances",
+      "p": 2
+     },
+     {
+      "n": "Ninja Health, Wellness, & Fitness",
+      "p": 2
+     },
+     {
       "n": "Polaroid Camcorders & Drones",
       "p": 2
      },
@@ -2260,10 +2252,6 @@
      },
      {
       "n": "Roku Brand TVs",
-      "p": 2
-     },
-     {
-      "n": "Select Collectibles & Memorabilia",
       "p": 2
      },
      {
@@ -2283,6 +2271,14 @@
       "p": 2
      },
      {
+      "n": "Shark Appliances",
+      "p": 2
+     },
+     {
+      "n": "Shark Health, Wellness, & Fitness",
+      "p": 2
+     },
+     {
       "n": "Sony Headphones",
       "p": 2
      },
@@ -2297,10 +2293,6 @@
      {
       "n": "Therabody",
       "p": 2
-     },
-     {
-      "n": "HP Inkjet Printers",
-      "p": 1.5
      },
      {
       "n": "Insta360 Products",
@@ -2352,6 +2344,10 @@
      },
      {
       "n": "Google Unlocked Cell Phones",
+      "p": 1
+     },
+     {
+      "n": "HP Inkjet Printers",
       "p": 1
      },
      {
@@ -2557,110 +2553,110 @@
     ]
    },
    "bf": {
-    "pct": 16,
+    "pct": 13,
     "listed": true,
     "upTo": true,
-    "min": 1.33,
+    "min": 1.08,
     "depts": [
      {
       "n": "Acer, ASUS, HP, Lenovo, Samsung Chromebooks",
-      "p": 16
+      "p": 13
      },
      {
       "n": "Logitech PC Gaming Accessories",
-      "p": 16
+      "p": 13
      },
      {
       "n": "Googlebooks",
-      "p": 16
+      "p": 13
      },
      {
       "n": "ASUS Routers",
-      "p": 16
+      "p": 13
      },
      {
       "n": "Dyson Health, Wellness & Personal Care, & Small Appliances",
-      "p": 13.33
+      "p": 10.83
      },
      {
       "n": "LG Home Audio & Speakers",
-      "p": 13.33
+      "p": 10.83
      },
      {
       "n": "LG Major Appliances",
-      "p": 13.33
+      "p": 10.83
      },
      {
       "n": "Logitech Computer Accessories & Peripherals",
-      "p": 13.33
+      "p": 10.83
      },
      {
       "n": "Ring Home Security & Monitoring",
-      "p": 13.33
+      "p": 10.83
      },
      {
       "n": "Alienware Gaming Laptops",
-      "p": 10.66
+      "p": 8.66
      },
      {
       "n": "Dell Gaming Laptops",
-      "p": 10.66
+      "p": 8.66
      },
      {
       "n": "Logitech Video Games",
-      "p": 10.66
+      "p": 8.66
      },
      {
       "n": "Meta Virtual Reality",
-      "p": 10.66
+      "p": 8.66
      },
      {
       "n": "Roku Flat-Screen TVs",
-      "p": 10.66
+      "p": 8.66
      },
      {
       "n": "Sonos Home Audio & Speakers",
-      "p": 10.66
+      "p": 8.66
      },
      {
       "n": "TCL Flat-Screen TVs",
-      "p": 10.66
+      "p": 8.66
      },
      {
       "n": "Acer Mini PCs",
-      "p": 8
+      "p": 6.5
      },
      {
       "n": "Lenovo Tablets",
-      "p": 8
+      "p": 6.5
      },
      {
       "n": "Skullcandy Headphones",
-      "p": 8
+      "p": 6.5
      },
      {
       "n": "Sony Digital Camers & Digital Camera Accessories",
-      "p": 8
+      "p": 6.5
      },
      {
       "n": "Select Categories 4%*",
-      "p": 5.33
+      "p": 4.33
      },
      {
       "n": "Select Categories 2%**",
-      "p": 2.66
+      "p": 2.16
      },
      {
       "n": "Select Lenovo Notebooks 2% SKUs***",
-      "p": 2.66
+      "p": 2.16
      },
      {
       "n": "Other (Exclusions Apply. See Terms)",
-      "p": 1.33
+      "p": 1.08
      },
      {
       "n": "Asus Snapdragon Notebooks****",
-      "p": 8
+      "p": 6.5
      }
     ]
    }
@@ -2733,14 +2729,14 @@
     ]
    },
    "cap": {
-    "pct": 0.5,
+    "pct": 0.75,
     "listed": true,
     "upTo": true,
     "min": 0,
     "depts": [
      {
       "n": "Home Appliances",
-      "p": 0.5
+      "p": 0.75
      },
      {
       "n": "Monitors",
@@ -3099,7 +3095,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7.5,
+    "pct": 5,
     "listed": true
    }
   },
@@ -3181,7 +3177,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 4,
     "listed": true
    },
    "tcb": {
@@ -3235,7 +3231,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 8.5,
+    "pct": 13,
     "listed": true
    }
   },
@@ -3361,7 +3357,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 3,
+    "pct": 6,
     "listed": true
    }
   },
@@ -3699,18 +3695,18 @@
     ]
    },
    "bf": {
-    "pct": 55,
+    "pct": 45,
     "listed": true,
     "upTo": true,
-    "min": 7.33,
+    "min": 6,
     "depts": [
      {
       "n": "New Temu Customer Order",
-      "p": 55
+      "p": 45
      },
      {
       "n": "Existing Temu Customer Order",
-      "p": 7.33
+      "p": 6
      }
     ]
    }
@@ -3748,14 +3744,14 @@
   },
   "expedia": {
    "rk": {
-    "pct": 3,
+    "pct": 6,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
      {
       "n": "Hotels and Homes",
-      "p": 3
+      "p": 6
      },
      {
       "n": "Things to Do",
