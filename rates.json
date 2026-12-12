@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-11",
- "capAsOf": "2026-12-10",
+ "asOf": "2026-12-12",
+ "capAsOf": "2026-12-12",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -723,18 +723,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 8,
     "listed": true,
     "upTo": true,
-    "min": 1.5,
+    "min": 4,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 3
+      "p": 8
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 1.5
+      "p": 4
      }
     ]
    },
@@ -755,7 +755,7 @@
     ]
    },
    "bf": {
-    "pct": 8,
+    "pct": 12,
     "listed": true
    }
   },
@@ -833,20 +833,8 @@
   },
   "bloomingdales": {
    "rk": {
-    "pct": 10,
-    "listed": true,
-    "upTo": true,
-    "min": 2,
-    "depts": [
-     {
-      "n": "Jewelry",
-      "p": 10
-     },
-     {
-      "n": "All Other Non-Excluded Items",
-      "p": 2
-     }
-    ]
+    "pct": 2,
+    "listed": true
    },
    "cap": {
     "pct": 2,
@@ -885,20 +873,8 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
-    "listed": true,
-    "upTo": true,
-    "min": 0.75,
-    "depts": [
-     {
-      "n": "Everything Else",
-      "p": 2
-     },
-     {
-      "n": "Sale and Clearance Flag",
-      "p": 0.75
-     }
-    ]
+    "pct": 3,
+    "listed": true
    },
    "tcb": {
     "pct": 6,
@@ -951,7 +927,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1041,14 +1017,22 @@
     "listed": false
    },
    "cap": {
-    "pct": 0.5,
+    "pct": 1,
     "listed": true,
     "upTo": true,
     "min": 0.25,
     "depts": [
      {
-      "n": "Everything Else",
+      "n": "Accessories & Apparel",
+      "p": 1
+     },
+     {
+      "n": "Non - Apparel & Accessories",
       "p": 0.5
+     },
+     {
+      "n": "Everything Else",
+      "p": 1
      },
      {
       "n": "Sale",
@@ -1177,20 +1161,8 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
-    "listed": true,
-    "upTo": true,
-    "min": 0.75,
-    "depts": [
-     {
-      "n": "Ship to Store",
-      "p": 1
-     },
-     {
-      "n": "Everything Else",
-      "p": 0.75
-     }
-    ]
+    "pct": 0.5,
+    "listed": true
    },
    "tcb": {
     "pct": null,
@@ -1241,12 +1213,24 @@
   },
   "shein": {
    "rk": {
-    "pct": 3,
+    "pct": 9,
     "listed": true
    },
    "cap": {
-    "pct": 2,
-    "listed": true
+    "pct": 3.5,
+    "listed": true,
+    "upTo": true,
+    "min": 0,
+    "depts": [
+     {
+      "n": "New Customer",
+      "p": 3.5
+     },
+     {
+      "n": "Existing Customer",
+      "p": 0
+     }
+    ]
    },
    "tcb": {
     "pct": 15,
@@ -1283,7 +1267,7 @@
   },
   "levis": {
    "rk": {
-    "pct": 6,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -1465,7 +1449,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 8,
     "listed": true
    },
    "tcb": {
@@ -1563,7 +1547,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 4,
+    "pct": 25,
     "listed": true
    },
    "tcb": {
@@ -1716,7 +1700,7 @@
     "min": 3.5,
     "depts": [
      {
-      "n": "Gucci, Bottega Veneta, Ferragamo, Off-White, or Versace",
+      "n": "Valentino; Gucci; Bottega Veneta; Tod's; Versace; Off-White; Ferragamo; Balenciaga; Burber",
       "p": 3.5
      },
      {
@@ -1728,11 +1712,11 @@
   },
   "zappos": {
    "rk": {
-    "pct": 2,
+    "pct": 10,
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 2.5,
     "listed": true
    },
    "tcb": {
@@ -1750,7 +1734,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1804,7 +1788,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -2075,6 +2059,10 @@
       "p": 5
      },
      {
+      "n": "reMarkable Tablets",
+      "p": 5
+     },
+     {
       "n": "Acer Mini PCs",
       "p": 4
      },
@@ -2172,10 +2160,6 @@
      },
      {
       "n": "Therabody",
-      "p": 3
-     },
-     {
-      "n": "reMarkable Tablets",
       "p": 3
      },
      {
@@ -2763,6 +2747,10 @@
       "p": 13
      },
      {
+      "n": "Dell Laptops",
+      "p": 13
+     },
+     {
       "n": "Dyson Health, Wellness & Personal Care, & Small Appliances",
       "p": 10.83
      },
@@ -2780,10 +2768,6 @@
      },
      {
       "n": "Ring Home Security & Monitoring",
-      "p": 10.83
-     },
-     {
-      "n": "Dell Laptops",
       "p": 10.83
      },
      {
@@ -2844,7 +2828,7 @@
      },
      {
       "n": "Asus Snapdragon Notebooks****",
-      "p": 6.5
+      "p": 8.66
      }
     ]
    }
@@ -3032,7 +3016,8 @@
    },
    "cap": {
     "pct": 1.5,
-    "listed": true
+    "listed": true,
+    "upTo": true
    },
    "tcb": {
     "pct": 4,
@@ -3419,7 +3404,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 13,
+    "pct": 8.5,
     "listed": true
    }
   },
@@ -3449,7 +3434,7 @@
     ]
    },
    "bf": {
-    "pct": 12,
+    "pct": 11,
     "listed": true
    }
   },
@@ -3507,18 +3492,18 @@
     ]
    },
    "cap": {
-    "pct": 1,
+    "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 0.25,
+    "min": 0.75,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 1
+      "p": 2
      },
      {
       "n": "Exclusives",
-      "p": 0.25
+      "p": 0.75
      }
     ]
    },
@@ -3781,7 +3766,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 6,
     "listed": true
    },
    "tcb": {
