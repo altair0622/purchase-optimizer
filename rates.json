@@ -183,7 +183,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -723,18 +723,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 8,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 4,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 2
+      "p": 8
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 1
+      "p": 4
      }
     ]
    },
@@ -783,7 +783,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 0.5,
     "listed": true
    },
    "tcb": {
@@ -885,8 +885,20 @@
     ]
    },
    "cap": {
-    "pct": 3,
-    "listed": true
+    "pct": 2,
+    "listed": true,
+    "upTo": true,
+    "min": 0.75,
+    "depts": [
+     {
+      "n": "Everything Else",
+      "p": 2
+     },
+     {
+      "n": "Sale and Clearance Flag",
+      "p": 0.75
+     }
+    ]
    },
    "tcb": {
     "pct": 6,
@@ -1669,7 +1681,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1729,7 +1741,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 1.5,
     "listed": true
    },
    "tcb": {
@@ -2765,7 +2777,7 @@
      },
      {
       "n": "ASUS Snapdragon SKUs***",
-      "p": 6
+      "p": 12
      },
      {
       "n": "HP Printers",
