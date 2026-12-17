@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-16",
- "capAsOf": "2026-12-16",
+ "asOf": "2026-12-17",
+ "capAsOf": "2026-12-17",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -723,18 +723,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 8,
+    "pct": 6,
     "listed": true,
     "upTo": true,
-    "min": 4,
+    "min": 3,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 8
+      "p": 6
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 4
+      "p": 3
      }
     ]
    },
@@ -1241,18 +1241,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 3.5,
+    "pct": 7.5,
     "listed": true,
     "upTo": true,
-    "min": 0,
+    "min": 0.5,
     "depts": [
      {
       "n": "New Customer",
-      "p": 3.5
+      "p": 7.5
      },
      {
-      "n": "Existing Customer",
-      "p": 0
+      "n": "Returning Customer",
+      "p": 0.5
      }
     ]
    },
@@ -1437,7 +1437,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2.5,
     "listed": true
    },
    "tcb": {
@@ -1481,7 +1481,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 10,
     "listed": true
    }
   },
@@ -1590,7 +1590,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3.5,
+    "pct": 2,
     "listed": true,
     "upTo": true
    },
@@ -1741,7 +1741,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1.5,
+    "pct": 2.5,
     "listed": true
    },
    "tcb": {
@@ -1813,7 +1813,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1831,7 +1831,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 3,
     "listed": true
    },
    "tcb": {
@@ -1849,7 +1849,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2.5,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -2716,10 +2716,6 @@
       "p": 15
      },
      {
-      "n": "Alienware Gaming Laptops",
-      "p": 12
-     },
-     {
       "n": "Amazon Tablets",
       "p": 12
      },
@@ -2729,10 +2725,6 @@
      },
      {
       "n": "Blink Home Security & Monitoring",
-      "p": 12
-     },
-     {
-      "n": "Dell Gaming Laptops",
       "p": 12
      },
      {
@@ -2749,10 +2741,6 @@
      },
      {
       "n": "JLab Headphones",
-      "p": 10
-     },
-     {
-      "n": "Logitech Computer Accessories & Peripherals",
       "p": 10
      },
      {
@@ -2785,10 +2773,6 @@
      },
      {
       "n": "reMarkable Tablets",
-      "p": 6
-     },
-     {
-      "n": "Skullcandy Headphones",
       "p": 6
      },
      {
@@ -3530,7 +3514,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
