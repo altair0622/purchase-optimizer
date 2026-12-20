@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19",
+ "asOf": "2026-12-20",
  "capAsOf": "2026-12-18",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
@@ -3806,18 +3806,18 @@
     ]
    },
    "tcb": {
-    "pct": 39,
+    "pct": 34,
     "listed": true,
     "upTo": true,
-    "min": 5,
+    "min": 3,
     "depts": [
      {
       "n": "New Temu Customer Purchase",
-      "p": 39
+      "p": 34
      },
      {
       "n": "Existing Temu Customer Purchase",
-      "p": 5
+      "p": 3
      }
     ]
    },
