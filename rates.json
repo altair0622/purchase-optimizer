@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "capAsOf": "2026-12-18",
+ "asOf": "2026-12-21",
+ "capAsOf": "2026-12-21",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -377,7 +377,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 0.5,
     "listed": true
    },
    "tcb": {
@@ -553,7 +553,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 0.1,
+    "pct": 2.1,
     "listed": true
    }
   },
@@ -587,18 +587,18 @@
     ]
    },
    "bf": {
-    "pct": 18,
+    "pct": 24,
     "listed": true,
     "upTo": true,
     "min": 0,
     "depts": [
      {
       "n": "Flash Deals",
-      "p": 18
+      "p": 24
      },
      {
       "n": "Extra Savings Deals",
-      "p": 18
+      "p": 24
      },
      {
       "n": "Apparel, Accessories, Shoes, & Jewelry",
@@ -727,18 +727,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 8,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 4,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 2
+      "p": 8
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 1
+      "p": 4
      }
     ]
    },
@@ -777,7 +777,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 4,
     "listed": true
    }
   },
@@ -849,7 +849,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 13,
+    "pct": 12,
     "listed": true
    }
   },
@@ -892,7 +892,7 @@
     "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 0.75,
+    "min": 1,
     "depts": [
      {
       "n": "Everything Else",
@@ -900,7 +900,7 @@
      },
      {
       "n": "Sale and Clearance Flag",
-      "p": 0.75
+      "p": 1
      }
     ]
    },
@@ -945,7 +945,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 8,
     "listed": true
    }
   },
@@ -1051,7 +1051,7 @@
     "min": 0.25,
     "depts": [
      {
-      "n": "Everything Else",
+      "n": "Accessories & Apparel",
       "p": 1
      },
      {
@@ -1059,7 +1059,7 @@
       "p": 0.5
      },
      {
-      "n": "Accessories & Apparel",
+      "n": "Everything Else",
       "p": 1
      },
      {
@@ -1401,7 +1401,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 6,
+    "pct": 4,
     "listed": true
    },
    "tcb": {
@@ -1437,7 +1437,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2.5,
+    "pct": 3,
     "listed": true
    },
    "tcb": {
@@ -1473,7 +1473,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 10,
     "listed": true
    },
    "tcb": {
@@ -1571,7 +1571,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 12,
+    "pct": 4,
     "listed": true
    },
    "tcb": {
@@ -1691,7 +1691,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 3,
     "listed": true
    },
    "tcb": {
@@ -1763,7 +1763,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2.5,
+    "pct": 1.5,
     "listed": true
    },
    "tcb": {
@@ -1771,7 +1771,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 4,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -1799,7 +1799,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1835,7 +1835,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -1915,14 +1915,14 @@
     ]
    },
    "cap": {
-    "pct": 2,
+    "pct": 1,
     "listed": true,
     "upTo": true,
-    "min": 2,
+    "min": 1,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 2
+      "p": 1
      }
     ]
    },
@@ -1931,16 +1931,8 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
-    "listed": true,
-    "upTo": true,
-    "min": 7,
-    "depts": [
-     {
-      "n": "Other",
-      "p": 7
-     }
-    ]
+    "pct": 5,
+    "listed": true
    }
   },
   "rei": {
@@ -2720,90 +2712,86 @@
     ]
    },
    "bf": {
-    "pct": 15,
+    "pct": 20,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 1.33,
     "depts": [
      {
+      "n": "ASUS Snapdragon SKUs***",
+      "p": 20
+     },
+     {
       "n": "Sonos Headphones",
-      "p": 15
+      "p": 20
      },
      {
       "n": "Sony Sound Bars",
-      "p": 15
+      "p": 20
      },
      {
       "n": "Amazon Tablets",
-      "p": 12
+      "p": 16
      },
      {
       "n": "Backbone Handheld Gaming",
-      "p": 12
+      "p": 16
      },
      {
       "n": "Blink Home Security & Monitoring",
-      "p": 12
+      "p": 16
      },
      {
       "n": "TCL Monitors",
-      "p": 12
+      "p": 16
      },
      {
       "n": "Western Digital (WD) Home Computing",
-      "p": 12
-     },
-     {
-      "n": "Dell Laptops",
-      "p": 10
+      "p": 16
      },
      {
       "n": "JLab Headphones",
-      "p": 10
-     },
-     {
-      "n": "Dyson Small Appliances, Health, Wellness & Personal Care",
-      "p": 8
-     },
-     {
-      "n": "Lenovo Tablets",
-      "p": 8
-     },
-     {
-      "n": "Logitech PC Gaming Accessories",
-      "p": 8
-     },
-     {
-      "n": "Logitech Video Games",
-      "p": 8
+      "p": 13.33
      },
      {
       "n": "Acer Mini PCs",
-      "p": 6
+      "p": 13.33
      },
      {
-      "n": "ASUS Snapdragon SKUs***",
-      "p": 12
+      "n": "Dyson Small Appliances, Health, Wellness & Personal Care",
+      "p": 10.66
+     },
+     {
+      "n": "Lenovo Tablets",
+      "p": 10.66
+     },
+     {
+      "n": "Logitech PC Gaming Accessories",
+      "p": 10.66
+     },
+     {
+      "n": "Logitech Video Games",
+      "p": 10.66
      },
      {
       "n": "HP Printers",
-      "p": 6
+      "p": 8
      },
      {
       "n": "reMarkable Tablets",
-      "p": 6
+      "p": 8
      },
      {
       "n": "Select Categories 4%*",
-      "p": 4
+      "p": 5.33
      },
      {
       "n": "Select Categories 2%**",
-      "p": 2
+      "p": 2.66
      },
      {
       "n": "Other (Exclusions Apply. See Terms)",
-      "p": 1
+      "p": 1.33
      }
     ]
    }
@@ -2814,7 +2802,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 0.5,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -3234,7 +3222,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -3242,7 +3230,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 5,
+    "pct": 8,
     "listed": true
    }
   },
@@ -3378,7 +3366,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 8,
     "listed": true
    }
   },
@@ -3496,7 +3484,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -3822,18 +3810,18 @@
     ]
    },
    "bf": {
-    "pct": 45,
+    "pct": 50,
     "listed": true,
     "upTo": true,
-    "min": 6,
+    "min": 6.66,
     "depts": [
      {
       "n": "New Temu Customer Order",
-      "p": 45
+      "p": 50
      },
      {
       "n": "Existing Temu Customer Order",
-      "p": 6
+      "p": 6.66
      }
     ]
    }
@@ -4199,16 +4187,16 @@
       "p": 2
      },
      {
-      "n": "Flight Express Deal",
-      "p": 0.75
-     },
-     {
       "n": "Cruise",
       "p": 0.75
      },
      {
       "n": "Rental Cars",
       "p": 1.5
+     },
+     {
+      "n": "Flight Express Deal",
+      "p": 0.75
      }
     ]
    },
