@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-22",
- "capAsOf": "2026-12-22",
+ "asOf": "2026-12-23",
+ "capAsOf": "2026-12-23",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -377,7 +377,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 0.5,
+    "pct": 5,
     "listed": true
    },
    "tcb": {
@@ -563,7 +563,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 0,
     "listed": true
    },
    "tcb": {
@@ -795,7 +795,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 3,
+    "pct": 1.8,
     "listed": true
    }
   },
@@ -849,7 +849,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 7,
     "listed": true
    }
   },
@@ -1051,7 +1051,7 @@
     "min": 0.25,
     "depts": [
      {
-      "n": "Accessories & Apparel",
+      "n": "Everything Else",
       "p": 1
      },
      {
@@ -1059,7 +1059,7 @@
       "p": 0.5
      },
      {
-      "n": "Everything Else",
+      "n": "Accessories & Apparel",
       "p": 1
      },
      {
@@ -1245,18 +1245,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 3.5,
+    "pct": 5,
     "listed": true,
     "upTo": true,
-    "min": 0,
+    "min": 1.5,
     "depts": [
      {
       "n": "New Customer",
-      "p": 3.5
+      "p": 5
      },
      {
-      "n": "Existing Customer",
-      "p": 0
+      "n": "Return Customer",
+      "p": 1.5
      }
     ]
    },
@@ -3252,7 +3252,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 2,
+    "pct": 7,
     "listed": true
    }
   },
@@ -3340,20 +3340,8 @@
     ]
    },
    "bf": {
-    "pct": 15,
-    "listed": true,
-    "upTo": true,
-    "min": 6,
-    "depts": [
-     {
-      "n": "US Customer Orders",
-      "p": 15
-     },
-     {
-      "n": "Other (Exclusions Apply)",
-      "p": 6
-     }
-    ]
+    "pct": 9,
+    "listed": true
    }
   },
   "walgreens": {
@@ -3370,7 +3358,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 9,
     "listed": true
    }
   },
@@ -3400,7 +3388,7 @@
     ]
    },
    "bf": {
-    "pct": 10,
+    "pct": 15,
     "listed": true
    }
   },
@@ -3514,7 +3502,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 2,
+    "pct": 7,
     "listed": true
    }
   },
@@ -3951,30 +3939,30 @@
     ]
    },
    "bf": {
-    "pct": 6,
+    "pct": 11,
     "listed": true,
     "upTo": true,
-    "min": 2,
+    "min": 3.66,
     "depts": [
      {
       "n": "Cruise",
-      "p": 6
+      "p": 11
      },
      {
       "n": "Activities",
-      "p": 5
+      "p": 9.16
      },
      {
       "n": "Hotel Or Vacation Rental",
-      "p": 4
+      "p": 7.33
      },
      {
       "n": "Package Booking",
-      "p": 2
+      "p": 3.66
      },
      {
       "n": "Car Rental",
-      "p": 2
+      "p": 3.66
      }
     ]
    }
@@ -4191,16 +4179,16 @@
       "p": 2
      },
      {
-      "n": "Flight Express Deal",
-      "p": 0.75
-     },
-     {
       "n": "Cruise",
       "p": 0.75
      },
      {
       "n": "Rental Cars",
       "p": 1.5
+     },
+     {
+      "n": "Flight Express Deal",
+      "p": 0.75
      }
     ]
    },
