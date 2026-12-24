@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-23",
- "capAsOf": "2026-12-23",
+ "asOf": "2026-12-24",
+ "capAsOf": "2026-12-24",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -377,7 +377,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 5,
+    "pct": 0.5,
     "listed": true
    },
    "tcb": {
@@ -759,7 +759,7 @@
     ]
    },
    "bf": {
-    "pct": 8,
+    "pct": 10,
     "listed": true
    }
   },
@@ -795,7 +795,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 1.8,
+    "pct": 3,
     "listed": true
    }
   },
@@ -1051,7 +1051,7 @@
     "min": 0.25,
     "depts": [
      {
-      "n": "Everything Else",
+      "n": "Accessories & Apparel",
       "p": 1
      },
      {
@@ -1059,7 +1059,7 @@
       "p": 0.5
      },
      {
-      "n": "Accessories & Apparel",
+      "n": "Everything Else",
       "p": 1
      },
      {
@@ -1255,7 +1255,7 @@
       "p": 5
      },
      {
-      "n": "Return Customer",
+      "n": "Existing Customer",
       "p": 1.5
      }
     ]
@@ -1579,7 +1579,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 13,
+    "pct": 14,
     "listed": true
    }
   },
@@ -1771,7 +1771,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 4,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -1835,7 +1835,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1871,7 +1871,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2.5,
+    "pct": 1.5,
     "listed": true
    },
    "tcb": {
@@ -3388,7 +3388,7 @@
     ]
    },
    "bf": {
-    "pct": 15,
+    "pct": 10,
     "listed": true
    }
   },
@@ -4179,16 +4179,16 @@
       "p": 2
      },
      {
+      "n": "Flight Express Deal",
+      "p": 0.75
+     },
+     {
       "n": "Cruise",
       "p": 0.75
      },
      {
       "n": "Rental Cars",
       "p": 1.5
-     },
-     {
-      "n": "Flight Express Deal",
-      "p": 0.75
      }
     ]
    },
