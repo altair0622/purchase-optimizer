@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-24",
- "capAsOf": "2026-12-24",
+ "asOf": "2026-12-25",
+ "capAsOf": "2026-12-25",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -727,18 +727,22 @@
     "listed": true
    },
    "cap": {
-    "pct": 8,
+    "pct": 13.5,
     "listed": true,
     "upTo": true,
     "min": 4,
     "depts": [
      {
-      "n": "Everything Else",
-      "p": 8
+      "n": "Lancome",
+      "p": 13.5
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
       "p": 4
+     },
+     {
+      "n": "Everything Else",
+      "p": 8
      }
     ]
    },
@@ -759,8 +763,24 @@
     ]
    },
    "bf": {
-    "pct": 10,
-    "listed": true
+    "pct": 15,
+    "listed": true,
+    "upTo": true,
+    "min": 4.5,
+    "depts": [
+     {
+      "n": "Lancome",
+      "p": 15
+     },
+     {
+      "n": "Other",
+      "p": 7.5
+     },
+     {
+      "n": "Big Ticket Items: Furniture, Mattresses, & Beds",
+      "p": 4.5
+     }
+    ]
    }
   },
   "kohls": {
@@ -795,7 +815,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 3,
+    "pct": 1.8,
     "listed": true
    }
   },
@@ -1579,7 +1599,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 14,
+    "pct": 13,
     "listed": true
    }
   },
@@ -1589,18 +1609,18 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 3.5,
     "listed": true,
     "upTo": true,
-    "min": 1.5,
+    "min": 2.5,
     "depts": [
      {
       "n": "Everything Else",
-      "p": 2
+      "p": 3.5
      },
      {
       "n": "Sale Items",
-      "p": 1.5
+      "p": 2.5
      }
     ]
    },
@@ -1853,7 +1873,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -2720,15 +2740,11 @@
     ]
    },
    "bf": {
-    "pct": 20,
+    "pct": 15,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
-     {
-      "n": "ASUS Snapdragon SKUs***",
-      "p": 20
-     },
      {
       "n": "Sonos Headphones",
       "p": 15
@@ -2736,10 +2752,6 @@
      {
       "n": "Sony Sound Bars",
       "p": 15
-     },
-     {
-      "n": "Amazon Tablets",
-      "p": 12
      },
      {
       "n": "Backbone Handheld Gaming",
@@ -2806,7 +2818,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1,
+    "pct": 0.5,
     "listed": true
    },
    "tcb": {
@@ -3316,7 +3328,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3.5,
+    "pct": 3,
     "listed": true
    },
    "tcb": {
@@ -4179,11 +4191,11 @@
       "p": 2
      },
      {
-      "n": "Flight Express Deal",
+      "n": "Cruise",
       "p": 0.75
      },
      {
-      "n": "Cruise",
+      "n": "Flight Express Deal",
       "p": 0.75
      },
      {
