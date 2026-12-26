@@ -146,11 +146,21 @@ export function parseRkTiers(html) {
   } catch { return null; }
 }
 
+// 🔴 2026-12-26: Rakuten 이 상점 페이지를 Next.js 로 바꿨다(12-16 무렵). <title> 은 이제 모든 상점이
+//    "Rakuten: Shop. Get Cash Back. Repeat." 로 같고(속성도 붙음), 상점 요율은 페이지 데이터의
+//    "metatitle_text":"Nike Coupons, Promo Codes & 2% Cash Back - …" 에 실린다. 그쪽을 먼저 읽고, 없으면 옛 <title>.
+function rkTitle(html) {
+  const dec = x => x.replace(/\\u0026/g, '&').replace(/&amp;/g, '&').replace(/&#x27;/g, "'");
+  const m = html.match(/"metatitle_text":"((?:[^"\\]|\\.)*)"/);
+  if (m) return dec(m[1]);
+  const t = html.match(/<title[^>]*>([^<]+)<\/title>/i);
+  return t ? dec(t[1]) : null;
+}
+
 export async function fetchRk(slug) {
   const html = await fetchHtml(`https://www.rakuten.com/shop/${slug}`);
   if (!html) return null;
-  const t = html.match(/<title>([^<]+)<\/title>/i);
-  const r = parseTitle(t ? t[1].replace(/&amp;/g, '&').replace(/&#x27;/g, "'") : null);
+  const r = parseTitle(rkTitle(html));
   if (r && r.upTo) {
     const depts = parseRkTiers(html);
     if (depts) { r.min = Math.min(...depts.map(d => d.p)); r.depts = depts; }
@@ -161,8 +171,7 @@ export async function fetchRk(slug) {
 export async function fetchTitle(slug) {
   const html = await fetchHtml(`https://www.rakuten.com/shop/${slug}`);
   if (!html) return null;
-  const m = html.match(/<title>([^<]+)<\/title>/i);
-  return m ? m[1].replace(/&amp;/g, '&').replace(/&#x27;/g, "'") : null;
+  return rkTitle(html);
 }
 
 export async function fetchTcb(slug) {
