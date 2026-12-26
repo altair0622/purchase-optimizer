@@ -1,24 +1,12 @@
 {
- "asOf": "2026-12-25",
- "capAsOf": "2026-12-25",
+ "asOf": "2026-12-26",
+ "capAsOf": "2026-12-26",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
    "rk": {
-    "pct": 4,
-    "listed": true,
-    "upTo": true,
-    "min": 2.5,
-    "depts": [
-     {
-      "n": "All Other Items",
-      "p": 4
-     },
-     {
-      "n": "Furniture",
-      "p": 2.5
-     }
-    ]
+    "pct": 0,
+    "listed": true
    },
    "cap": {
     "pct": 0.5,
@@ -415,20 +403,8 @@
   },
   "acehardware": {
    "rk": {
-    "pct": 2,
-    "listed": true,
-    "upTo": true,
-    "min": 1,
-    "depts": [
-     {
-      "n": "All Other Items",
-      "p": 2
-     },
-     {
-      "n": "Snow Equipment",
-      "p": 1
-     }
-    ]
+    "pct": 10,
+    "listed": true
    },
    "cap": {
     "pct": 1,
@@ -723,26 +699,26 @@
   },
   "macys": {
    "rk": {
-    "pct": 6,
+    "pct": 10,
     "listed": true
    },
    "cap": {
-    "pct": 13.5,
+    "pct": 12,
     "listed": true,
     "upTo": true,
-    "min": 4,
+    "min": 3.5,
     "depts": [
      {
       "n": "Lancome",
-      "p": 13.5
+      "p": 12
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 4
+      "p": 3.5
      },
      {
       "n": "Everything Else",
-      "p": 8
+      "p": 7
      }
     ]
    },
@@ -815,7 +791,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 1.8,
+    "pct": 3,
     "listed": true
    }
   },
@@ -857,7 +833,7 @@
   },
   "bloomingdales": {
    "rk": {
-    "pct": 10,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -879,7 +855,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -893,20 +869,8 @@
   },
   "neimanmarcus": {
    "rk": {
-    "pct": 15,
-    "listed": true,
-    "upTo": true,
-    "min": 2,
-    "depts": [
-     {
-      "n": "All Other Non-Excluded Items",
-      "p": 15
-     },
-     {
-      "n": "Beauty",
-      "p": 2
-     }
-    ]
+    "pct": 2,
+    "listed": true
    },
    "cap": {
     "pct": 2,
@@ -993,7 +957,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -1261,7 +1225,7 @@
   },
   "shein": {
    "rk": {
-    "pct": 6,
+    "pct": 3,
     "listed": true
    },
    "cap": {
@@ -1315,7 +1279,7 @@
   },
   "levis": {
    "rk": {
-    "pct": 2,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -1381,7 +1345,7 @@
   },
   "calvinklein": {
    "rk": {
-    "pct": 4,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -1421,7 +1385,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 4,
+    "pct": 3,
     "listed": true
    },
    "tcb": {
@@ -1453,11 +1417,11 @@
   },
   "toryburch": {
    "rk": {
-    "pct": 2,
+    "pct": 10,
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2.5,
     "listed": true
    },
    "tcb": {
@@ -1489,7 +1453,7 @@
   },
   "nike": {
    "rk": {
-    "pct": 6,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -1507,18 +1471,18 @@
   },
   "adidas": {
    "rk": {
-    "pct": 4,
+    "pct": 10,
     "listed": true,
     "upTo": true,
-    "min": 2,
+    "min": 4,
     "depts": [
      {
       "n": "All Other Non-Excluded Items",
-      "p": 4
+      "p": 10
      },
      {
       "n": "Samba, Gazelle, Spezial, EVO SL",
-      "p": 2
+      "p": 4
      }
     ]
    },
@@ -1587,7 +1551,7 @@
   },
   "underarmour": {
    "rk": {
-    "pct": 4,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -1605,7 +1569,7 @@
   },
   "puma": {
    "rk": {
-    "pct": 3,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -1707,11 +1671,11 @@
   },
   "finishline": {
    "rk": {
-    "pct": 8,
+    "pct": 2,
     "listed": true
    },
    "cap": {
-    "pct": 3,
+    "pct": 2,
     "listed": true
    },
    "tcb": {
@@ -1905,7 +1869,7 @@
   },
   "patagonia": {
    "rk": {
-    "pct": 7,
+    "pct": 5,
     "listed": true
    },
    "cap": {
@@ -2020,21 +1984,25 @@
   },
   "bestbuy": {
    "rk": {
-    "pct": 9,
+    "pct": 10,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
+     {
+      "n": "Backbone Labs Handheld Gaming",
+      "p": 10
+     },
+     {
+      "n": "Select ASUS Computing Products Powered by Snapdragon",
+      "p": 10
+     },
      {
       "n": "HP Printers",
       "p": 9
      },
      {
       "n": "Amazon Tablets",
-      "p": 8
-     },
-     {
-      "n": "Backbone Labs Handheld Gaming",
       "p": 8
      },
      {
@@ -2050,6 +2018,10 @@
       "p": 7.5
      },
      {
+      "n": "Select Vivitar Digital Cameras",
+      "p": 7.5
+     },
+     {
       "n": "Sony Sound Bars",
       "p": 7.5
      },
@@ -2058,11 +2030,7 @@
       "p": 6
      },
      {
-      "n": "Dell & Alienware Gaming Laptops",
-      "p": 6
-     },
-     {
-      "n": "Dell Laptops",
+      "n": "Corsair Computer Cards & Components",
       "p": 6
      },
      {
@@ -2078,15 +2046,15 @@
       "p": 6
      },
      {
+      "n": "Lenovo Mini PCs",
+      "p": 6
+     },
+     {
       "n": "Logitech Video Games",
       "p": 6
      },
      {
-      "n": "Meta Glasses",
-      "p": 6
-     },
-     {
-      "n": "Select ASUS Computing Products Powered by Snapdragon",
+      "n": "Sandisk Computer Cards & Components",
       "p": 6
      },
      {
@@ -2102,19 +2070,11 @@
       "p": 6
      },
      {
-      "n": "Acer Laptops",
-      "p": 5
-     },
-     {
       "n": "Acer Mini PCs",
       "p": 5
      },
      {
       "n": "Corsair Computer Accessories & Peripherals",
-      "p": 5
-     },
-     {
-      "n": "Dyson Appliances",
       "p": 5
      },
      {
@@ -2126,43 +2086,15 @@
       "p": 5
      },
      {
-      "n": "Lenovo Gaming Laptops",
+      "n": "Select Lenovo Laptops",
       "p": 5
      },
      {
-      "n": "Skullcandy Headphones",
-      "p": 5
-     },
-     {
-      "n": "reMarkable Tablets",
-      "p": 5
-     },
-     {
-      "n": "Corsair Computer Cards & Components",
-      "p": 4
-     },
-     {
-      "n": "Electrolux Appliances",
-      "p": 4
-     },
-     {
-      "n": "Frigidaire Appliances",
-      "p": 4
-     },
-     {
-      "n": "LG Appliances",
-      "p": 4
-     },
-     {
-      "n": "Lenovo Mini PCs",
+      "n": "Lenovo Tablets",
       "p": 4
      },
      {
       "n": "Norelco Small and Major Appliances",
-      "p": 4
-     },
-     {
-      "n": "Oakley Meta Glasses",
       "p": 4
      },
      {
@@ -2171,14 +2103,6 @@
      },
      {
       "n": "Polaroid Camcorders & Drones",
-      "p": 4
-     },
-     {
-      "n": "Sandisk Computer Cards & Components",
-      "p": 4
-     },
-     {
-      "n": "Select Lenovo Laptops",
       "p": 4
      },
      {
@@ -2194,11 +2118,11 @@
       "p": 3
      },
      {
-      "n": "DJI Camcorders & Drones",
+      "n": "Frigidaire Appliances",
       "p": 3
      },
      {
-      "n": "HP Laser Printers",
+      "n": "Hisense TVs",
       "p": 3
      },
      {
@@ -2206,15 +2130,11 @@
       "p": 3
      },
      {
-      "n": "Lenovo Tablets",
+      "n": "LG Appliances",
       "p": 3
      },
      {
-      "n": "Logitech PC Gaming Accessories",
-      "p": 3
-     },
-     {
-      "n": "Ring Home Security & Monitoring",
+      "n": "Lenovo Gaming Laptops",
       "p": 3
      },
      {
@@ -2226,27 +2146,27 @@
       "p": 3
      },
      {
-      "n": "Therabody",
-      "p": 3
+      "n": "IBUYPOWER brand",
+      "p": 2.5
      },
      {
       "n": "JBL Cove Speakers",
       "p": 2.5
      },
      {
-      "n": "Asus PC Gaming Accessories",
-      "p": 2
-     },
-     {
       "n": "Chromebooks",
       "p": 2
      },
      {
-      "n": "CyberPowerPC Products",
+      "n": "De'longhi Appliances",
       "p": 2
      },
      {
-      "n": "De'longhi Appliances",
+      "n": "Dell & Alienware Gaming Laptops",
+      "p": 2
+     },
+     {
+      "n": "Electrolux Appliances",
       "p": 2
      },
      {
@@ -2255,14 +2175,6 @@
      },
      {
       "n": "Epson Projectors & Screens",
-      "p": 2
-     },
-     {
-      "n": "HyperX PC Gaming Accessories",
-      "p": 2
-     },
-     {
-      "n": "IBUYPOWER brand",
       "p": 2
      },
      {
@@ -2283,14 +2195,6 @@
      },
      {
       "n": "Lexar Memory Cards",
-      "p": 2
-     },
-     {
-      "n": "Meta Virtual Reality Products",
-      "p": 2
-     },
-     {
-      "n": "Nikon Camcorders & Drones",
       "p": 2
      },
      {
@@ -2318,10 +2222,6 @@
       "p": 2
      },
      {
-      "n": "Select Intel Laptops",
-      "p": 2
-     },
-     {
       "n": "Select TVs",
       "p": 2
      },
@@ -2342,16 +2242,32 @@
       "p": 2
      },
      {
+      "n": "reMarkable Tablets",
+      "p": 2
+     },
+     {
+      "n": "Asus PC Gaming Accessories",
+      "p": 1.5
+     },
+     {
+      "n": "DJI Camcorders & Drones",
+      "p": 1.5
+     },
+     {
       "n": "GE & GE Profile Appliances",
       "p": 1.5
      },
      {
-      "n": "Insta360 Products",
+      "n": "HyperX PC Gaming Accessories",
       "p": 1.5
      },
      {
       "n": "Sony TVs",
       "p": 1.5
+     },
+     {
+      "n": "Acer Laptops",
+      "p": 1
      },
      {
       "n": "All Other Cell Phones (Excluding iPhones)",
@@ -2363,10 +2279,6 @@
      },
      {
       "n": "Appliances",
-      "p": 1
-     },
-     {
-      "n": "Asus Routers",
       "p": 1
      },
      {
@@ -2382,6 +2294,14 @@
       "p": 1
      },
      {
+      "n": "Dell Laptops",
+      "p": 1
+     },
+     {
+      "n": "Dyson Appliances",
+      "p": 1
+     },
+     {
       "n": "Electric Transportation",
       "p": 1
      },
@@ -2390,7 +2310,7 @@
       "p": 1
      },
      {
-      "n": "Fitbit Wearable Technology",
+      "n": "HP Laser Printers",
       "p": 1
      },
      {
@@ -2398,11 +2318,11 @@
       "p": 1
      },
      {
-      "n": "Hisense TVs",
+      "n": "Home, Furniture & Office",
       "p": 1
      },
      {
-      "n": "Home, Furniture & Office",
+      "n": "Insta360 Products",
       "p": 1
      },
      {
@@ -2410,7 +2330,15 @@
       "p": 1
      },
      {
+      "n": "Nikon Camcorders & Drones",
+      "p": 1
+     },
+     {
       "n": "Outdoor Living",
+      "p": 1
+     },
+     {
+      "n": "Ring Home Security & Monitoring",
       "p": 1
      },
      {
@@ -2418,23 +2346,23 @@
       "p": 1
      },
      {
+      "n": "Select Google Fitbits",
+      "p": 1
+     },
+     {
+      "n": "Skullcandy Headphones",
+      "p": 1
+     },
+     {
       "n": "Smart Home",
       "p": 1
      },
      {
-      "n": "Sony Digital Camera Accessories",
-      "p": 1
-     },
-     {
-      "n": "Sony Digital Cameras",
-      "p": 1
-     },
-     {
-      "n": "TCL TVs",
-      "p": 1
-     },
-     {
       "n": "TV & Home Theater",
+      "p": 1
+     },
+     {
+      "n": "Therabody",
       "p": 1
      },
      {
@@ -3180,7 +3108,7 @@
   },
   "dyson": {
    "rk": {
-    "pct": 10,
+    "pct": 1,
     "listed": true
    },
    "cap": {
@@ -3198,7 +3126,7 @@
   },
   "sharkninja": {
    "rk": {
-    "pct": 4,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -3424,7 +3352,7 @@
   },
   "carters": {
    "rk": {
-    "pct": 4,
+    "pct": 10,
     "listed": true
    },
    "cap": {
@@ -3442,18 +3370,18 @@
   },
   "lego": {
    "rk": {
-    "pct": 7.5,
+    "pct": 2.5,
     "listed": true,
     "upTo": true,
-    "min": 3,
+    "min": 1.5,
     "depts": [
      {
       "n": "All Other Non-Excluded Items",
-      "p": 7.5
+      "p": 2.5
      },
      {
       "n": "Exclusives & Hard to Find Items",
-      "p": 3
+      "p": 1.5
      }
     ]
    },
@@ -3524,7 +3452,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -3538,24 +3466,8 @@
   },
   "staples": {
    "rk": {
-    "pct": 4,
-    "listed": true,
-    "upTo": true,
-    "min": 2,
-    "depts": [
-     {
-      "n": "All Other Non-Excluded Items",
-      "p": 4
-     },
-     {
-      "n": "Ink & Toner",
-      "p": 2
-     },
-     {
-      "n": "Tech",
-      "p": 2
-     }
-    ]
+    "pct": 2,
+    "listed": true
    },
    "cap": {
     "pct": 2,
@@ -3863,13 +3775,17 @@
   },
   "expedia": {
    "rk": {
-    "pct": 3,
+    "pct": 10,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
      {
       "n": "Hotels and Homes",
+      "p": 10
+     },
+     {
+      "n": "Cruises",
       "p": 3
      },
      {
@@ -3981,14 +3897,14 @@
   },
   "hotels": {
    "rk": {
-    "pct": 3,
+    "pct": 10,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
      {
       "n": "Hotel Bookings",
-      "p": 3
+      "p": 10
      },
      {
       "n": "Cars",
@@ -4051,14 +3967,14 @@
   },
   "booking": {
    "rk": {
-    "pct": 6,
+    "pct": 5,
     "listed": true,
     "upTo": true,
     "min": 2,
     "depts": [
      {
       "n": "Accommodations",
-      "p": 6
+      "p": 5
      },
      {
       "n": "Rental Cars Pre-Paid",
@@ -4191,16 +4107,16 @@
       "p": 2
      },
      {
-      "n": "Cruise",
-      "p": 0.75
-     },
-     {
       "n": "Flight Express Deal",
       "p": 0.75
      },
      {
       "n": "Rental Cars",
       "p": 1.5
+     },
+     {
+      "n": "Cruise",
+      "p": 0.75
      }
     ]
    },
