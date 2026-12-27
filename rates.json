@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26",
+ "asOf": "2026-12-27",
  "capAsOf": "2026-12-26",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
@@ -403,8 +403,20 @@
   },
   "acehardware": {
    "rk": {
-    "pct": 10,
-    "listed": true
+    "pct": 2,
+    "listed": true,
+    "upTo": true,
+    "min": 1,
+    "depts": [
+     {
+      "n": "All Other Items",
+      "p": 2
+     },
+     {
+      "n": "Snow Equipment",
+      "p": 1
+     }
+    ]
    },
    "cap": {
     "pct": 1,
@@ -699,7 +711,7 @@
   },
   "macys": {
    "rk": {
-    "pct": 10,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -723,11 +735,15 @@
     ]
    },
    "tcb": {
-    "pct": 7,
+    "pct": 12,
     "listed": true,
     "upTo": true,
     "min": 3,
     "depts": [
+     {
+      "n": "Lancome Purchase",
+      "p": 12
+     },
      {
       "n": "Online Purchases - See Exclusions",
       "p": 7
@@ -791,7 +807,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 3,
+    "pct": 1.8,
     "listed": true
    }
   },
@@ -1279,7 +1295,7 @@
   },
   "levis": {
    "rk": {
-    "pct": 10,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -1407,7 +1423,7 @@
     "listed": true
    },
    "tcb": {
-    "pct": 10,
+    "pct": 6,
     "listed": true
    },
    "bf": {
@@ -1425,7 +1441,7 @@
     "listed": true
    },
    "tcb": {
-    "pct": 4,
+    "pct": 10,
     "listed": true
    },
    "bf": {
@@ -1471,18 +1487,18 @@
   },
   "adidas": {
    "rk": {
-    "pct": 10,
+    "pct": 4,
     "listed": true,
     "upTo": true,
-    "min": 4,
+    "min": 2,
     "depts": [
      {
       "n": "All Other Non-Excluded Items",
-      "p": 10
+      "p": 4
      },
      {
       "n": "Samba, Gazelle, Spezial, EVO SL",
-      "p": 4
+      "p": 2
      }
     ]
    },
@@ -1507,22 +1523,22 @@
     ]
    },
    "tcb": {
-    "pct": 7,
+    "pct": 5,
     "listed": true,
     "upTo": true,
-    "min": 4,
+    "min": 2,
     "depts": [
      {
       "n": "Training, Weightlifting & Workout",
-      "p": 7
+      "p": 5
      },
      {
       "n": "Online Purchase",
-      "p": 6
+      "p": 4
      },
      {
       "n": "Adidas Samba, Gazelle, Spezial and EVO SL",
-      "p": 4
+      "p": 2
      }
     ]
    },
@@ -1551,7 +1567,7 @@
   },
   "underarmour": {
    "rk": {
-    "pct": 10,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -1569,7 +1585,7 @@
   },
   "puma": {
    "rk": {
-    "pct": 10,
+    "pct": 3,
     "listed": true
    },
    "cap": {
@@ -1589,18 +1605,18 @@
     ]
    },
    "tcb": {
-    "pct": 8,
+    "pct": 15,
     "listed": true,
     "upTo": true,
-    "min": 2,
+    "min": 12,
     "depts": [
      {
       "n": "Online Purchase",
-      "p": 8
+      "p": 15
      },
      {
       "n": "Sale",
-      "p": 2
+      "p": 12
      }
     ]
    },
@@ -1641,7 +1657,7 @@
   },
   "footlocker": {
    "rk": {
-    "pct": 10,
+    "pct": 6,
     "listed": true
    },
    "cap": {
@@ -1671,7 +1687,7 @@
   },
   "finishline": {
    "rk": {
-    "pct": 2,
+    "pct": 8,
     "listed": true
    },
    "cap": {
@@ -2402,20 +2418,12 @@
       "p": 12
      },
      {
-      "n": "Amazon Tablets",
-      "p": 12
-     },
-     {
       "n": "Logitech Gaming Accessories",
       "p": 10
      },
      {
       "n": "Peag Jlab Headphones",
       "p": 12
-     },
-     {
-      "n": "Dyson",
-      "p": 10
      },
      {
       "n": "HP mini PCs",
@@ -2426,15 +2434,15 @@
       "p": 12
      },
      {
-      "n": "WD drives & storage",
-      "p": 12
-     },
-     {
-      "n": "Meta Augment Reality (AI)",
-      "p": 12
+      "n": "Dyson",
+      "p": 4
      },
      {
       "n": "Sony video & home theatre",
+      "p": 12
+     },
+     {
+      "n": "Amazon Tablets",
       "p": 12
      },
      {
@@ -2458,10 +2466,6 @@
       "p": 8
      },
      {
-      "n": "HP laser printers",
-      "p": 6
-     },
-     {
       "n": "Skullcandy",
       "p": 4
      },
@@ -2476,6 +2480,10 @@
      {
       "n": "Acer mini PCs",
       "p": 12
+     },
+     {
+      "n": "HP laser printers",
+      "p": 4
      },
      {
       "n": "Chromebooks",
@@ -2503,10 +2511,6 @@
      },
      {
       "n": "reMarkable tablets",
-      "p": 6
-     },
-     {
-      "n": "Meta Quest VR",
       "p": 6
      },
      {
@@ -2555,6 +2559,10 @@
      },
      {
       "n": "Ring",
+      "p": 4
+     },
+     {
+      "n": "ASUS laptops",
       "p": 4
      },
      {
@@ -2634,10 +2642,6 @@
       "p": 3
      },
      {
-      "n": "Hisense TV",
-      "p": 2
-     },
-     {
       "n": "Online Purchase (see exclusions)",
       "p": 2
      },
@@ -2648,6 +2652,10 @@
      {
       "n": "Trading Cards",
       "p": 2
+     },
+     {
+      "n": "Hisense TV",
+      "p": 6
      },
      {
       "n": "SteelSeries computing accessories",
@@ -2974,8 +2982,24 @@
     "listed": true
    },
    "tcb": {
-    "pct": 1,
-    "listed": true
+    "pct": 8,
+    "listed": true,
+    "upTo": true,
+    "min": 1,
+    "depts": [
+     {
+      "n": "Software",
+      "p": 8
+     },
+     {
+      "n": "HD Retail, Network Retail, Flash Memory, Cables, Motherboards, Cases",
+      "p": 3
+     },
+     {
+      "n": "All Other Purchase",
+      "p": 1
+     }
+    ]
    },
    "bf": {
     "pct": 6,
@@ -3170,7 +3194,7 @@
     "listed": true
    },
    "tcb": {
-    "pct": 7,
+    "pct": 4,
     "listed": true
    },
    "bf": {
@@ -3189,7 +3213,19 @@
    },
    "tcb": {
     "pct": 4,
-    "listed": true
+    "listed": true,
+    "upTo": true,
+    "min": 2,
+    "depts": [
+     {
+      "n": "Online Purchase",
+      "p": 4
+     },
+     {
+      "n": "Order Promo Code is FRAG20",
+      "p": 2
+     }
+    ]
    },
    "bf": {
     "pct": 7,
@@ -3252,7 +3288,7 @@
   },
   "iherb": {
    "rk": {
-    "pct": 2,
+    "pct": 6,
     "listed": true
    },
    "cap": {
@@ -3260,14 +3296,14 @@
     "listed": true
    },
    "tcb": {
-    "pct": 3,
+    "pct": 10,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
      {
       "n": "Orders shipped to USA and other countries",
-      "p": 3
+      "p": 10
      },
      {
       "n": "Orders shipped to Ukraine/Hong Kong/Kazakhstan",
@@ -3294,7 +3330,7 @@
     "listed": true
    },
    "tcb": {
-    "pct": 8,
+    "pct": 4,
     "listed": true
    },
    "bf": {
@@ -3315,15 +3351,15 @@
     "pct": 10,
     "listed": true,
     "upTo": true,
-    "min": 7,
+    "min": 8,
     "depts": [
      {
       "n": "Health Online Purchase",
-      "p": 10
+      "p": 8
      },
      {
       "n": "Photo Purchase",
-      "p": 7
+      "p": 10
      }
     ]
    },
@@ -3352,7 +3388,7 @@
   },
   "carters": {
    "rk": {
-    "pct": 10,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -3619,7 +3655,7 @@
      },
      {
       "n": "Clothing, Shoes, Accessories, Jewelry & Watches, eBay Motors, Health & Beauty",
-      "p": 3
+      "p": 1.5
      },
      {
       "n": "Baby, Toys & Hobbies, Books, Movies & Music, Collectibles & Art, Home & Garden, Pet Supplies, Sports & Leisure",
@@ -3710,18 +3746,18 @@
     ]
    },
    "tcb": {
-    "pct": 34,
+    "pct": 39,
     "listed": true,
     "upTo": true,
-    "min": 3,
+    "min": 5,
     "depts": [
      {
       "n": "New Temu Customer Purchase",
-      "p": 34
+      "p": 39
      },
      {
       "n": "Existing Temu Customer Purchase",
-      "p": 3
+      "p": 5
      }
     ]
    },
@@ -3775,17 +3811,17 @@
   },
   "expedia": {
    "rk": {
-    "pct": 10,
+    "pct": 3,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
      {
-      "n": "Hotels and Homes",
-      "p": 10
+      "n": "Cruises",
+      "p": 3
      },
      {
-      "n": "Cruises",
+      "n": "Hotels and Homes",
       "p": 3
      },
      {
@@ -3827,18 +3863,18 @@
     ]
    },
    "tcb": {
-    "pct": 12,
+    "pct": 7,
     "listed": true,
     "upTo": true,
-    "min": 3,
+    "min": 2,
     "depts": [
      {
       "n": "Hotels",
-      "p": 12
+      "p": 7
      },
      {
       "n": "Activities",
-      "p": 8
+      "p": 5
      },
      {
       "n": "Car Rental",
@@ -3846,19 +3882,19 @@
      },
      {
       "n": "Package Bookings",
-      "p": 4
+      "p": 5
      },
      {
       "n": "Hotels",
-      "p": 8
+      "p": 6
      },
      {
       "n": "Activities",
-      "p": 8
+      "p": 5
      },
      {
       "n": "Car Rental",
-      "p": 5
+      "p": 2
      },
      {
       "n": "Packages",
@@ -3897,14 +3933,14 @@
   },
   "hotels": {
    "rk": {
-    "pct": 10,
+    "pct": 3,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
      {
       "n": "Hotel Bookings",
-      "p": 10
+      "p": 3
      },
      {
       "n": "Cars",
@@ -3939,7 +3975,15 @@
     "min": 5,
     "depts": [
      {
-      "n": "Existing Hotels.com Customer - Completed Stays",
+      "n": "Booking $1000&#x2B;",
+      "p": 10
+     },
+     {
+      "n": "Booking $500 to $999.99",
+      "p": 8
+     },
+     {
+      "n": "Booking under $500",
       "p": 5
      },
      {
@@ -3967,14 +4011,14 @@
   },
   "booking": {
    "rk": {
-    "pct": 5,
+    "pct": 8,
     "listed": true,
     "upTo": true,
     "min": 2,
     "depts": [
      {
       "n": "Accommodations",
-      "p": 5
+      "p": 8
      },
      {
       "n": "Rental Cars Pre-Paid",
@@ -4015,14 +4059,14 @@
     ]
    },
    "tcb": {
-    "pct": 6,
+    "pct": 7,
     "listed": true,
     "upTo": true,
     "min": 3,
     "depts": [
      {
       "n": "Hotels",
-      "p": 6
+      "p": 7
      },
      {
       "n": "Car Rental - Pay in advance",
