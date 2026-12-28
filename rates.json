@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-27",
- "capAsOf": "2026-12-26",
+ "asOf": "2026-12-28",
+ "capAsOf": "2026-12-28",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
   "crateandbarrel": {
@@ -161,7 +161,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 3,
     "listed": true
    }
   },
@@ -179,7 +179,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -197,7 +197,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -365,7 +365,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 0.5,
+    "pct": 5,
     "listed": true
    },
    "tcb": {
@@ -373,30 +373,30 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 3.5,
+    "min": 1,
     "depts": [
      {
       "n": "Decor",
-      "p": 7
+      "p": 2
      },
      {
       "n": "Lawn & Garden",
-      "p": 7
+      "p": 2
      },
      {
       "n": "Tools & Hardware",
-      "p": 7
+      "p": 2
      },
      {
       "n": "Seasonal & Cleaning",
-      "p": 7
+      "p": 2
      },
      {
       "n": "Other",
-      "p": 3.5
+      "p": 1
      }
     ]
    }
@@ -439,18 +439,18 @@
     ]
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true,
     "upTo": true,
-    "min": 4.5,
+    "min": 1.2,
     "depts": [
      {
       "n": "Heaters & Winter Goods",
-      "p": 4.5
+      "p": 1.2
      },
      {
       "n": "Other",
-      "p": 9
+      "p": 2.4
      }
     ]
    }
@@ -505,7 +505,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    }
   },
@@ -575,66 +575,66 @@
     ]
    },
    "bf": {
-    "pct": 18,
+    "pct": 12,
     "listed": true,
     "upTo": true,
     "min": 0,
     "depts": [
      {
       "n": "Flash Deals",
-      "p": 18
+      "p": 12
      },
      {
       "n": "Extra Savings Deals",
-      "p": 18
+      "p": 12
      },
      {
       "n": "Apparel, Accessories, Shoes, & Jewelry",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Sports & Outdoors",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Automotive",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Home Improvement, Hardware & Tools, DIY",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Cook & Dine (Kitchen)",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Bed & Bath",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Smart Home Management",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Furniture",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Patio & Garden",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Toys",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Books & Magazines",
-      "p": 4.5
+      "p": 3
      },
      {
       "n": "Media, Gaming, & Electronics",
-      "p": 1.5
+      "p": 1
      },
      {
       "n": "Other",
@@ -715,22 +715,22 @@
     "listed": true
    },
    "cap": {
-    "pct": 12,
+    "pct": 13.5,
     "listed": true,
     "upTo": true,
-    "min": 3.5,
+    "min": 4,
     "depts": [
      {
       "n": "Lancome",
-      "p": 12
+      "p": 13.5
      },
      {
       "n": "Macy's Marketplace and Furniture, Mattresses, Rugs",
-      "p": 3.5
+      "p": 4
      },
      {
       "n": "Everything Else",
-      "p": 7
+      "p": 8
      }
     ]
    },
@@ -755,22 +755,22 @@
     ]
    },
    "bf": {
-    "pct": 15,
+    "pct": 10,
     "listed": true,
     "upTo": true,
-    "min": 4.5,
+    "min": 3,
     "depts": [
      {
       "n": "Lancome",
-      "p": 15
+      "p": 10
      },
      {
       "n": "Other",
-      "p": 7.5
+      "p": 5
      },
      {
       "n": "Big Ticket Items: Furniture, Mattresses, & Beds",
-      "p": 4.5
+      "p": 3
      }
     ]
    }
@@ -789,7 +789,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    }
   },
@@ -861,7 +861,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 1.2,
     "listed": true
    }
   },
@@ -879,7 +879,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 11,
+    "pct": 6,
     "listed": true
    }
   },
@@ -909,7 +909,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 1.2,
     "listed": true
    }
   },
@@ -927,7 +927,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -945,7 +945,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -963,7 +963,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -981,7 +981,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 1.8,
     "listed": true
    }
   },
@@ -1017,7 +1017,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -1085,7 +1085,7 @@
     ]
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -1215,26 +1215,26 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 3,
     "listed": true,
     "upTo": true,
-    "min": 2.66,
+    "min": 1,
     "depts": [
      {
       "n": "ASOS iOS",
-      "p": 2.66
+      "p": 1
      },
      {
       "n": "ASOS Android",
-      "p": 2.66
+      "p": 1
      },
      {
       "n": "New ASOS Customer Desktop Order",
-      "p": 8
+      "p": 3
      },
      {
       "n": "Existing ASOS Customer Desktop Order",
-      "p": 5.33
+      "p": 2
      }
     ]
    }
@@ -1277,18 +1277,18 @@
     ]
    },
    "bf": {
-    "pct": 20,
+    "pct": 11,
     "listed": true,
     "upTo": true,
-    "min": 1.33,
+    "min": 0.73,
     "depts": [
      {
       "n": "New SHEIN Customer Order",
-      "p": 20
+      "p": 11
      },
      {
       "n": "Existing SHEIN Customer Order",
-      "p": 1.33
+      "p": 0.73
      }
     ]
    }
@@ -1319,7 +1319,7 @@
     ]
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    }
   },
@@ -1355,7 +1355,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 1.2,
     "listed": true
    }
   },
@@ -1373,7 +1373,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 1.8,
     "listed": true
    }
   },
@@ -1409,7 +1409,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 20,
+    "pct": 15,
     "listed": true
    }
   },
@@ -1427,13 +1427,13 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
   "toryburch": {
    "rk": {
-    "pct": 10,
+    "pct": 6,
     "listed": true
    },
    "cap": {
@@ -1445,7 +1445,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -1561,7 +1561,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 10,
+    "pct": 5,
     "listed": true
    }
   },
@@ -1571,7 +1571,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 4,
+    "pct": 25,
     "listed": true
    },
    "tcb": {
@@ -1579,7 +1579,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 13,
+    "pct": 8,
     "listed": true
    }
   },
@@ -1621,18 +1621,18 @@
     ]
    },
    "bf": {
-    "pct": 18,
+    "pct": 10,
     "listed": true,
     "upTo": true,
-    "min": 13.84,
+    "min": 7.69,
     "depts": [
      {
       "n": "Sale Items",
-      "p": 13.84
+      "p": 7.69
      },
      {
       "n": "Other",
-      "p": 18
+      "p": 10
      }
     ]
    }
@@ -1651,7 +1651,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 15,
+    "pct": 10,
     "listed": true
    }
   },
@@ -1681,7 +1681,7 @@
     ]
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
@@ -1699,7 +1699,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 10,
+    "pct": 3,
     "listed": true
    }
   },
@@ -1741,18 +1741,18 @@
     ]
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 3.5,
+    "min": 1,
     "depts": [
      {
       "n": "Valentino; Gucci; Bottega Veneta; Tod's; Versace; Off-White; Ferragamo; Balenciaga; Burber",
-      "p": 3.5
+      "p": 1
      },
      {
       "n": "Other",
-      "p": 7
+      "p": 2
      }
     ]
    }
@@ -1763,7 +1763,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 1.5,
+    "pct": 2.5,
     "listed": true
    },
    "tcb": {
@@ -1771,7 +1771,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 2.4,
+    "pct": 4,
     "listed": true
    }
   },
@@ -1789,7 +1789,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
@@ -1807,7 +1807,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 1.2,
     "listed": true
    }
   },
@@ -1825,7 +1825,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
@@ -1861,7 +1861,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
@@ -1931,14 +1931,14 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 1.2,
     "listed": true,
     "upTo": true,
-    "min": 7,
+    "min": 1.2,
     "depts": [
      {
       "n": "Other",
-      "p": 7
+      "p": 1.2
      }
     ]
    }
@@ -1975,7 +1975,7 @@
     "listed": false
    },
    "bf": {
-    "pct": 8,
+    "pct": 3,
     "listed": true
    }
   },
@@ -2262,10 +2262,6 @@
       "p": 2
      },
      {
-      "n": "Asus PC Gaming Accessories",
-      "p": 1.5
-     },
-     {
       "n": "DJI Camcorders & Drones",
       "p": 1.5
      },
@@ -2355,10 +2351,6 @@
      },
      {
       "n": "Ring Home Security & Monitoring",
-      "p": 1
-     },
-     {
-      "n": "Samsung TVs",
       "p": 1
      },
      {
@@ -2848,7 +2840,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    }
   },
@@ -2908,18 +2900,18 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 1.8,
     "listed": true,
     "upTo": true,
-    "min": 2.66,
+    "min": 0.6,
     "depts": [
      {
       "n": "HP Home Laptops & Desktops",
-      "p": 2.66
+      "p": 0.6
      },
      {
       "n": "Other",
-      "p": 8
+      "p": 1.8
      }
     ]
    }
@@ -2950,7 +2942,7 @@
     ]
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -3002,7 +2994,7 @@
     ]
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -3020,7 +3012,7 @@
     "listed": false
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -3054,7 +3046,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -3108,7 +3100,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -3136,7 +3128,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2.5,
+    "pct": 1,
     "listed": true
    },
    "tcb": {
@@ -3144,7 +3136,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 1.2,
     "listed": true
    }
   },
@@ -3162,7 +3154,7 @@
     "listed": false
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -3180,7 +3172,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -3228,7 +3220,7 @@
     ]
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    }
   },
@@ -3264,7 +3256,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -3316,7 +3308,7 @@
     ]
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
@@ -3334,7 +3326,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
@@ -3400,7 +3392,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 1.2,
     "listed": true
    }
   },
@@ -3442,7 +3434,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 8,
+    "pct": 3,
     "listed": true
    }
   },
@@ -3460,7 +3452,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   },
@@ -3478,7 +3470,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    }
   },
@@ -3496,7 +3488,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    }
   },
@@ -3514,7 +3506,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 9,
+    "pct": 4,
     "listed": true
    }
   },
@@ -3544,42 +3536,42 @@
     ]
    },
    "bf": {
-    "pct": 10,
+    "pct": 3,
     "listed": true,
     "upTo": true,
-    "min": 1,
+    "min": 0.3,
     "depts": [
      {
       "n": "Supplies",
-      "p": 10
+      "p": 3
      },
      {
       "n": "Cleaning, Breakroom & Storage",
-      "p": 8
+      "p": 2.4
      },
      {
       "n": "Copy & Print Services",
-      "p": 8
+      "p": 2.4
      },
      {
       "n": "Printers & Paper",
-      "p": 4
+      "p": 1.2
      },
      {
       "n": "Chairs & Seating",
-      "p": 4
+      "p": 1.2
      },
      {
       "n": "Furniture",
-      "p": 4
+      "p": 1.2
      },
      {
       "n": "Computers & Electronics Accessories",
-      "p": 2
+      "p": 0.6
      },
      {
       "n": "Other",
-      "p": 1
+      "p": 0.3
      }
     ]
    }
@@ -3696,7 +3688,7 @@
     "listed": true
    },
    "cap": {
-    "pct": 2,
+    "pct": 3,
     "listed": true
    },
    "tcb": {
@@ -3704,22 +3696,22 @@
     "listed": true
    },
    "bf": {
-    "pct": 11,
+    "pct": 4,
     "listed": true,
     "upTo": true,
-    "min": 5.5,
+    "min": 2,
     "depts": [
      {
       "n": "Womens/Mens Clothing, Garden Supplies",
-      "p": 11
+      "p": 4
      },
      {
       "n": "Other",
-      "p": 9.16
+      "p": 3.33
      },
      {
       "n": "Home/Garden, Hair/Wigs, Appliances",
-      "p": 5.5
+      "p": 2
      }
     ]
    }
@@ -3903,30 +3895,30 @@
     ]
    },
    "bf": {
-    "pct": 11,
+    "pct": 4,
     "listed": true,
     "upTo": true,
-    "min": 3.66,
+    "min": 1.33,
     "depts": [
      {
       "n": "Cruise",
-      "p": 11
+      "p": 4
      },
      {
       "n": "Activities",
-      "p": 9.16
+      "p": 3.33
      },
      {
       "n": "Hotel Or Vacation Rental",
-      "p": 7.33
+      "p": 2.67
      },
      {
       "n": "Package Booking",
-      "p": 3.66
+      "p": 1.33
      },
      {
       "n": "Car Rental",
-      "p": 3.66
+      "p": 1.33
      }
     ]
    }
@@ -3993,18 +3985,18 @@
     ]
    },
    "bf": {
-    "pct": 9,
+    "pct": 2.4,
     "listed": true,
     "upTo": true,
-    "min": 3.37,
+    "min": 0.9,
     "depts": [
      {
       "n": "Hotel Booking",
-      "p": 9
+      "p": 2.4
      },
      {
       "n": "Rental Car",
-      "p": 3.37
+      "p": 0.9
      }
     ]
    }
@@ -4083,30 +4075,30 @@
     ]
    },
    "bf": {
-    "pct": 11,
+    "pct": 4,
     "listed": true,
     "upTo": true,
-    "min": 6.96,
+    "min": 2.53,
     "depts": [
      {
       "n": "Attractions",
-      "p": 7.33
+      "p": 2.67
      },
      {
       "n": "Accommodations",
-      "p": 7.33
+      "p": 2.67
      },
      {
       "n": "Airport Taxis",
-      "p": 7.33
+      "p": 2.67
      },
      {
       "n": "Cars Pay Local",
-      "p": 6.96
+      "p": 2.53
      },
      {
       "n": "Cars Pay Now",
-      "p": 11
+      "p": 4
      }
     ]
    }
@@ -4155,12 +4147,12 @@
       "p": 0.75
      },
      {
-      "n": "Rental Cars",
-      "p": 1.5
-     },
-     {
       "n": "Cruise",
       "p": 0.75
+     },
+     {
+      "n": "Rental Cars",
+      "p": 1.5
      }
     ]
    },
@@ -4189,26 +4181,26 @@
     ]
    },
    "bf": {
-    "pct": 11,
+    "pct": 4,
     "listed": true,
     "upTo": true,
-    "min": 5.5,
+    "min": 2,
     "depts": [
      {
       "n": "Hotel",
-      "p": 11
+      "p": 4
      },
      {
       "n": "Rental Car",
-      "p": 11
+      "p": 4
      },
      {
       "n": "Cruise",
-      "p": 5.5
+      "p": 2
      },
      {
       "n": "Flight Express Deal",
-      "p": 7.33
+      "p": 2.67
      }
     ]
    }
@@ -4227,7 +4219,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 10,
+    "pct": 3,
     "listed": true
    }
   },
@@ -4245,7 +4237,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 1,
     "listed": true
    }
   }
