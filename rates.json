@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "capAsOf": "2026-12-29",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
@@ -746,7 +746,7 @@
      },
      {
       "n": "Online Purchases - See Exclusions",
-      "p": 7
+      "p": 6
      },
      {
       "n": "Marketplace, Mattresses, Furniture, Fine Jewelry Purchases",
@@ -755,22 +755,18 @@
     ]
    },
    "bf": {
-    "pct": 12,
+    "pct": 10,
     "listed": true,
     "upTo": true,
-    "min": 3.6,
+    "min": 5,
     "depts": [
      {
       "n": "Lancome",
-      "p": 12
+      "p": 10
      },
      {
       "n": "Other",
-      "p": 6
-     },
-     {
-      "n": "Big Ticket Items: Furniture, Mattresses, & Beds",
-      "p": 3.6
+      "p": 5
      }
     ]
    }
@@ -879,7 +875,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 10,
+    "pct": 11,
     "listed": true
    }
   },
@@ -1085,7 +1081,7 @@
     ]
    },
    "bf": {
-    "pct": 4,
+    "pct": 9,
     "listed": true
    }
   },
@@ -1261,18 +1257,18 @@
     ]
    },
    "tcb": {
-    "pct": 25,
+    "pct": 15,
     "listed": true,
     "upTo": true,
-    "min": 3,
+    "min": 1,
     "depts": [
      {
       "n": "New SHEIN Customer Purchase",
-      "p": 25
+      "p": 15
      },
      {
       "n": "Existing SHEIN Customer Purchase",
-      "p": 3
+      "p": 1
      }
     ]
    },
@@ -1441,7 +1437,7 @@
     "listed": true
    },
    "tcb": {
-    "pct": 10,
+    "pct": 6,
     "listed": true
    },
    "bf": {
@@ -1633,18 +1629,18 @@
     ]
    },
    "bf": {
-    "pct": 13,
+    "pct": 18,
     "listed": true,
     "upTo": true,
-    "min": 10,
+    "min": 13.84,
     "depts": [
      {
       "n": "Sale Items",
-      "p": 10
+      "p": 13.84
      },
      {
       "n": "Other",
-      "p": 13
+      "p": 18
      }
     ]
    }
@@ -2030,15 +2026,19 @@
       "p": 9
      },
      {
+      "n": "Lenovo Googlebooks",
+      "p": 9
+     },
+     {
+      "n": "WD Home Computing Products",
+      "p": 9
+     },
+     {
       "n": "Amazon Tablets",
       "p": 8
      },
      {
       "n": "Sonos Headphones",
-      "p": 7.5
-     },
-     {
-      "n": "Lenovo Googlebooks",
       "p": 7.5
      },
      {
@@ -2055,6 +2055,10 @@
      },
      {
       "n": "Blink Home Security and Video",
+      "p": 6
+     },
+     {
+      "n": "Corsair Computer Accessories & Peripherals",
       "p": 6
      },
      {
@@ -2090,10 +2094,6 @@
       "p": 6
      },
      {
-      "n": "WD Home Computing Products",
-      "p": 6
-     },
-     {
       "n": "Western Digital Home Computing Products",
       "p": 6
      },
@@ -2102,11 +2102,11 @@
       "p": 5
      },
      {
-      "n": "Corsair Computer Accessories & Peripherals",
+      "n": "Dyson Health, Wellness & Personal Care",
       "p": 5
      },
      {
-      "n": "Dyson Health, Wellness & Personal Care",
+      "n": "Energizer Cell Phone Chargers & Cables",
       "p": 5
      },
      {
@@ -2116,6 +2116,10 @@
      {
       "n": "Select Lenovo Laptops",
       "p": 5
+     },
+     {
+      "n": "IBUYPOWER brand",
+      "p": 4
      },
      {
       "n": "Lenovo Tablets",
@@ -2154,7 +2158,7 @@
       "p": 3
      },
      {
-      "n": "Energizer Cell Phone Chargers & Cables",
+      "n": "Dell & Alienware Gaming Laptops",
       "p": 3
      },
      {
@@ -2166,19 +2170,11 @@
       "p": 3
      },
      {
-      "n": "IBUYPOWER brand",
-      "p": 3
-     },
-     {
       "n": "Insignia Products",
       "p": 3
      },
      {
       "n": "LG Appliances",
-      "p": 3
-     },
-     {
-      "n": "Lenovo Gaming Laptops",
       "p": 3
      },
      {
@@ -2188,6 +2184,10 @@
      {
       "n": "Sonos Home Audio & Speakers",
       "p": 3
+     },
+     {
+      "n": "Insta360 Products",
+      "p": 2.5
      },
      {
       "n": "JBL Cove Speakers",
@@ -2206,10 +2206,6 @@
       "p": 2
      },
      {
-      "n": "Dell & Alienware Gaming Laptops",
-      "p": 2
-     },
-     {
       "n": "Dyson Appliances",
       "p": 2
      },
@@ -2223,10 +2219,6 @@
      },
      {
       "n": "HP Gaming Laptops",
-      "p": 2
-     },
-     {
-      "n": "Insta360 Products",
       "p": 2
      },
      {
@@ -2302,6 +2294,10 @@
       "p": 2
      },
      {
+      "n": "CyberPowerPC Products",
+      "p": 1.5
+     },
+     {
       "n": "GE & GE Profile Appliances",
       "p": 1.5
      },
@@ -2351,10 +2347,6 @@
      },
      {
       "n": "Epson Printers",
-      "p": 1
-     },
-     {
-      "n": "HP Laser Printers",
       "p": 1
      },
      {
@@ -2454,8 +2446,12 @@
       "p": 12
      },
      {
-      "n": "Dyson",
-      "p": 4
+      "n": "Acer mini PCs",
+      "p": 12
+     },
+     {
+      "n": "Western Digital PC Gaming Tech",
+      "p": 15
      },
      {
       "n": "Sony video & home theatre",
@@ -2494,15 +2490,11 @@
       "p": 4
      },
      {
-      "n": "Google Chromebooks",
-      "p": 2
-     },
-     {
-      "n": "Acer mini PCs",
-      "p": 12
-     },
-     {
       "n": "HP laser printers",
+      "p": 4
+     },
+     {
+      "n": "Google Chromebooks",
       "p": 4
      },
      {
@@ -2572,6 +2564,10 @@
      {
       "n": "Nikon",
       "p": 2
+     },
+     {
+      "n": "Dyson",
+      "p": 4
      },
      {
       "n": "Shark & Ninja small appliances &#x2B; health & personal care",
@@ -2676,6 +2672,10 @@
      {
       "n": "Hisense TV",
       "p": 6
+     },
+     {
+      "n": "Corsair home computing accesories",
+      "p": 2
      },
      {
       "n": "SteelSeries computing accessories",
@@ -3237,22 +3237,10 @@
    },
    "tcb": {
     "pct": 4,
-    "listed": true,
-    "upTo": true,
-    "min": 2,
-    "depts": [
-     {
-      "n": "Online Purchase",
-      "p": 4
-     },
-     {
-      "n": "Order Promo Code is FRAG20",
-      "p": 2
-     }
-    ]
+    "listed": true
    },
    "bf": {
-    "pct": 2,
+    "pct": 7,
     "listed": true
    }
   },
@@ -3320,14 +3308,14 @@
     "listed": true
    },
    "tcb": {
-    "pct": 10,
+    "pct": 15,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
      {
       "n": "Orders shipped to USA and other countries",
-      "p": 10
+      "p": 15
      },
      {
       "n": "Orders shipped to Ukraine/Hong Kong/Kazakhstan",
@@ -3358,7 +3346,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 6,
+    "pct": 9,
     "listed": true
    }
   },
@@ -3372,10 +3360,10 @@
     "listed": true
    },
    "tcb": {
-    "pct": 10,
+    "pct": 8,
     "listed": true,
     "upTo": true,
-    "min": 8,
+    "min": 7,
     "depts": [
      {
       "n": "Health Online Purchase",
@@ -3383,7 +3371,7 @@
      },
      {
       "n": "Photo Purchase",
-      "p": 10
+      "p": 7
      }
     ]
    },
@@ -3716,7 +3704,7 @@
   },
   "aliexpress": {
    "rk": {
-    "pct": 4,
+    "pct": 18,
     "listed": true
    },
    "cap": {
@@ -3770,18 +3758,18 @@
     ]
    },
    "tcb": {
-    "pct": 39,
+    "pct": 34,
     "listed": true,
     "upTo": true,
-    "min": 5,
+    "min": 3,
     "depts": [
      {
       "n": "New Temu Customer Purchase",
-      "p": 39
+      "p": 34
      },
      {
       "n": "Existing Temu Customer Purchase",
-      "p": 5
+      "p": 3
      }
     ]
    },
@@ -3887,18 +3875,18 @@
     ]
    },
    "tcb": {
-    "pct": 7,
+    "pct": 12,
     "listed": true,
     "upTo": true,
-    "min": 2,
+    "min": 3,
     "depts": [
      {
       "n": "Hotels",
-      "p": 7
+      "p": 12
      },
      {
       "n": "Activities",
-      "p": 5
+      "p": 8
      },
      {
       "n": "Car Rental",
@@ -3906,19 +3894,19 @@
      },
      {
       "n": "Package Bookings",
-      "p": 5
+      "p": 4
      },
      {
       "n": "Hotels",
-      "p": 6
+      "p": 8
      },
      {
       "n": "Activities",
-      "p": 5
+      "p": 8
      },
      {
       "n": "Car Rental",
-      "p": 2
+      "p": 5
      },
      {
       "n": "Packages",
@@ -3993,7 +3981,7 @@
     ]
    },
    "tcb": {
-    "pct": 12,
+    "pct": 10,
     "listed": true,
     "upTo": true,
     "min": 5,
@@ -4009,10 +3997,6 @@
      {
       "n": "Booking under $500",
       "p": 5
-     },
-     {
-      "n": "New Hotels.com Customer - Completed Stays",
-      "p": 12
      }
     ]
    },
@@ -4083,14 +4067,14 @@
     ]
    },
    "tcb": {
-    "pct": 7,
+    "pct": 6,
     "listed": true,
     "upTo": true,
     "min": 3,
     "depts": [
      {
       "n": "Hotels",
-      "p": 7
+      "p": 6
      },
      {
       "n": "Car Rental - Pay in advance",
