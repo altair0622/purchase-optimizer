@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "capAsOf": "2026-12-29",
  "source": "rakuten.com·topcashback.com·befrugal.com·capitaloneshopping.com 공개 페이지(로그인 불필요, 기본율은 전 회원 동일)",
  "stores": {
@@ -23,18 +23,18 @@
   },
   "cb2": {
    "rk": {
-    "pct": 4,
+    "pct": 2,
     "listed": true,
     "upTo": true,
-    "min": 2,
+    "min": 1,
     "depts": [
      {
       "n": "All Other Non-Excluded Items",
-      "p": 4
+      "p": 2
      },
      {
       "n": "Furniture",
-      "p": 2
+      "p": 1
      }
     ]
    },
@@ -711,8 +711,20 @@
   },
   "macys": {
    "rk": {
-    "pct": 2,
-    "listed": true
+    "pct": 3,
+    "listed": true,
+    "upTo": true,
+    "min": 2,
+    "depts": [
+     {
+      "n": "Select Furniture & Mattresses",
+      "p": 3
+     },
+     {
+      "n": "All Other Categories",
+      "p": 2
+     }
+    ]
    },
    "cap": {
     "pct": 13.5,
@@ -755,18 +767,18 @@
     ]
    },
    "bf": {
-    "pct": 10,
+    "pct": 15,
     "listed": true,
     "upTo": true,
-    "min": 5,
+    "min": 7.5,
     "depts": [
      {
       "n": "Lancome",
-      "p": 10
+      "p": 15
      },
      {
       "n": "Other",
-      "p": 5
+      "p": 7.5
      }
     ]
    }
@@ -803,7 +815,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 3,
+    "pct": 1.8,
     "listed": true
    }
   },
@@ -1291,7 +1303,7 @@
   },
   "levis": {
    "rk": {
-    "pct": 2,
+    "pct": 5,
     "listed": true
    },
    "cap": {
@@ -1665,7 +1677,7 @@
   },
   "footlocker": {
    "rk": {
-    "pct": 6,
+    "pct": 3,
     "listed": true
    },
    "cap": {
@@ -1695,7 +1707,7 @@
   },
   "finishline": {
    "rk": {
-    "pct": 8,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -1779,7 +1791,7 @@
     "listed": true
    },
    "bf": {
-    "pct": 4,
+    "pct": 2.4,
     "listed": true
    }
   },
@@ -1793,7 +1805,7 @@
     "listed": true
    },
    "tcb": {
-    "pct": 7,
+    "pct": 2,
     "listed": true
    },
    "bf": {
@@ -2018,15 +2030,15 @@
       "p": 10
      },
      {
+      "n": "Lenovo Googlebooks",
+      "p": 10
+     },
+     {
       "n": "Select ASUS Computing Products Powered by Snapdragon",
       "p": 10
      },
      {
       "n": "HP Printers",
-      "p": 9
-     },
-     {
-      "n": "Lenovo Googlebooks",
       "p": 9
      },
      {
@@ -2042,6 +2054,10 @@
       "p": 7.5
      },
      {
+      "n": "Corsair Computer Accessories & Peripherals",
+      "p": 7.5
+     },
+     {
       "n": "Select Sony Video and Projectors",
       "p": 7.5
      },
@@ -2054,11 +2070,15 @@
       "p": 7.5
      },
      {
-      "n": "Blink Home Security and Video",
+      "n": "Dell & Alienware Gaming Laptops",
+      "p": 6.5
+     },
+     {
+      "n": "ASUS Gaming Laptops",
       "p": 6
      },
      {
-      "n": "Corsair Computer Accessories & Peripherals",
+      "n": "Blink Home Security and Video",
       "p": 6
      },
      {
@@ -2066,11 +2086,23 @@
       "p": 6
      },
      {
+      "n": "DJI Camcorders & Drones",
+      "p": 6
+     },
+     {
       "n": "Epson EcoTank Printers",
       "p": 6
      },
      {
+      "n": "GE Profile Countertop Ice Makers",
+      "p": 6
+     },
+     {
       "n": "HP Mini PCs",
+      "p": 6
+     },
+     {
+      "n": "IBUYPOWER brand",
       "p": 6
      },
      {
@@ -2079,6 +2111,10 @@
      },
      {
       "n": "Lenovo Mini PCs",
+      "p": 6
+     },
+     {
+      "n": "Lenovo Tablets",
       "p": 6
      },
      {
@@ -2110,19 +2146,15 @@
       "p": 5
      },
      {
-      "n": "GE Profile Countertop Ice Makers",
-      "p": 5
-     },
-     {
       "n": "Select Lenovo Laptops",
       "p": 5
      },
      {
-      "n": "IBUYPOWER brand",
+      "n": "HP Gaming Laptops",
       "p": 4
      },
      {
-      "n": "Lenovo Tablets",
+      "n": "Hisense TVs",
       "p": 4
      },
      {
@@ -2142,10 +2174,6 @@
       "p": 4
      },
      {
-      "n": "ASUS Gaming Laptops",
-      "p": 3
-     },
-     {
       "n": "Acer Chromebooks",
       "p": 3
      },
@@ -2158,15 +2186,7 @@
       "p": 3
      },
      {
-      "n": "Dell & Alienware Gaming Laptops",
-      "p": 3
-     },
-     {
       "n": "Frigidaire Appliances",
-      "p": 3
-     },
-     {
-      "n": "Hisense TVs",
       "p": 3
      },
      {
@@ -2174,7 +2194,19 @@
       "p": 3
      },
      {
+      "n": "Insta360 Products",
+      "p": 3
+     },
+     {
       "n": "LG Appliances",
+      "p": 3
+     },
+     {
+      "n": "LG Laptops",
+      "p": 3
+     },
+     {
+      "n": "Laptops Powered by Snapdragon",
       "p": 3
      },
      {
@@ -2186,19 +2218,11 @@
       "p": 3
      },
      {
-      "n": "Insta360 Products",
-      "p": 2.5
-     },
-     {
       "n": "JBL Cove Speakers",
       "p": 2.5
      },
      {
       "n": "Chromebooks",
-      "p": 2
-     },
-     {
-      "n": "DJI Camcorders & Drones",
       "p": 2
      },
      {
@@ -2218,7 +2242,7 @@
       "p": 2
      },
      {
-      "n": "HP Gaming Laptops",
+      "n": "Google Home Automation Devices",
       "p": 2
      },
      {
@@ -2226,15 +2250,7 @@
       "p": 2
      },
      {
-      "n": "LG Laptops",
-      "p": 2
-     },
-     {
       "n": "LG TVs",
-      "p": 2
-     },
-     {
-      "n": "Laptops Powered by Snapdragon",
       "p": 2
      },
      {
@@ -2298,11 +2314,19 @@
       "p": 1.5
      },
      {
+      "n": "Dell Laptops",
+      "p": 1.5
+     },
+     {
       "n": "GE & GE Profile Appliances",
       "p": 1.5
      },
      {
       "n": "HyperX PC Gaming Accessories",
+      "p": 1.5
+     },
+     {
+      "n": "Nikon Camcorders & Drones",
       "p": 1.5
      },
      {
@@ -2338,10 +2362,6 @@
       "p": 1
      },
      {
-      "n": "Dell Laptops",
-      "p": 1
-     },
-     {
       "n": "Electric Transportation",
       "p": 1
      },
@@ -2359,10 +2379,6 @@
      },
      {
       "n": "Intel Laptops",
-      "p": 1
-     },
-     {
-      "n": "Nikon Camcorders & Drones",
       "p": 1
      },
      {
@@ -2426,10 +2442,6 @@
       "p": 15
      },
      {
-      "n": "Dell & Alienware Gaming Laptops",
-      "p": 12
-     },
-     {
       "n": "Logitech Gaming Accessories",
       "p": 10
      },
@@ -2458,10 +2470,6 @@
       "p": 12
      },
      {
-      "n": "Amazon Tablets",
-      "p": 12
-     },
-     {
       "n": "Epson EcoTank printers",
       "p": 10
      },
@@ -2475,10 +2483,6 @@
      },
      {
       "n": "Select Major Appliances: Fridges, Washers & Dryers",
-      "p": 8
-     },
-     {
-      "n": "Acer Laptops",
       "p": 8
      },
      {
@@ -2522,19 +2526,11 @@
       "p": 8
      },
      {
-      "n": "reMarkable tablets",
-      "p": 6
-     },
-     {
       "n": "Sony Cameras",
       "p": 6
      },
      {
       "n": "Philips, Sonicare & Norelco",
-      "p": 5
-     },
-     {
-      "n": "Corsair PC Gaming Accessories",
       "p": 5
      },
      {
@@ -2614,14 +2610,6 @@
       "p": 4
      },
      {
-      "n": "Notebooks - Qualcomm, LG & Acer",
-      "p": 4
-     },
-     {
-      "n": "JLab",
-      "p": 4
-     },
-     {
       "n": "HyperX",
       "p": 4
      },
@@ -2630,23 +2618,15 @@
       "p": 4
      },
      {
+      "n": "LG Notebooks",
+      "p": 4
+     },
+     {
       "n": "ASUS Accessories",
       "p": 4
      },
      {
-      "n": "Blink Home security",
-      "p": 4
-     },
-     {
-      "n": "Corsair PC Gaming Accessories",
-      "p": 4
-     },
-     {
       "n": "Laptops & tablets (excludes Apple)",
-      "p": 4
-     },
-     {
-      "n": "Sonos Audio and Speakers",
       "p": 4
      },
      {
@@ -2696,11 +2676,15 @@
     ]
    },
    "bf": {
-    "pct": 15,
+    "pct": 20,
     "listed": true,
     "upTo": true,
     "min": 1,
     "depts": [
+     {
+      "n": "Backbone Handheld Gaming",
+      "p": 20
+     },
      {
       "n": "Sonos Headphones",
       "p": 15
@@ -2708,10 +2692,6 @@
      {
       "n": "Sony Sound Bars",
       "p": 15
-     },
-     {
-      "n": "Backbone Handheld Gaming",
-      "p": 12
      },
      {
       "n": "Blink Home Security & Monitoring",
@@ -2742,20 +2722,16 @@
       "p": 8
      },
      {
-      "n": "Acer Mini PCs",
-      "p": 6
+      "n": "Midea Major Appliances",
+      "p": 8
      },
      {
-      "n": "HP Printers",
+      "n": "Acer Mini PCs",
       "p": 6
      },
      {
       "n": "reMarkable Tablets",
       "p": 6
-     },
-     {
-      "n": "Dyson Small Appliances, Health, Wellness & Personal Care",
-      "p": 4
      },
      {
       "n": "Select Categories 4%*",
@@ -3264,7 +3240,7 @@
   },
   "gnc": {
    "rk": {
-    "pct": 2,
+    "pct": 4,
     "listed": true
    },
    "cap": {
@@ -3300,7 +3276,7 @@
   },
   "iherb": {
    "rk": {
-    "pct": 6,
+    "pct": 2,
     "listed": true
    },
    "cap": {
@@ -3875,18 +3851,18 @@
     ]
    },
    "tcb": {
-    "pct": 12,
+    "pct": 7,
     "listed": true,
     "upTo": true,
-    "min": 3,
+    "min": 2,
     "depts": [
      {
       "n": "Hotels",
-      "p": 12
+      "p": 7
      },
      {
       "n": "Activities",
-      "p": 8
+      "p": 5
      },
      {
       "n": "Car Rental",
@@ -3894,19 +3870,19 @@
      },
      {
       "n": "Package Bookings",
-      "p": 4
+      "p": 5
      },
      {
       "n": "Hotels",
-      "p": 8
+      "p": 6
      },
      {
       "n": "Activities",
-      "p": 8
+      "p": 5
      },
      {
       "n": "Car Rental",
-      "p": 5
+      "p": 2
      },
      {
       "n": "Packages",
